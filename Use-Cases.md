@@ -1,4 +1,4 @@
-**Use Case 1 :**
+**Use Case 1: System**
 
 [Case 1.1 - Initialize the system](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1-:--Initialize-The-System)
 
@@ -10,14 +10,14 @@
 
 [Case 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications) 
 
-**Use Case 3 :**
+**Use Case 3:**
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
 
 [Case 3.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:)
 
 
-**Use Case 4 :**
+**Use Case 4:**
 
 [Case 4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:)
 
