@@ -1,28 +1,3 @@
 **Version 0 :**
 * [Use Cases](https://github.com/naomikorem/MarketSystem/wiki/Use-Cases)
 
-**Use Case 3 :**
-
-[Case 3.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:)
-
-[Case 3.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:)
-
-
-**Use Case 4 :**
-
-[Case 4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:)
-
-[Case 4.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.2:)
-
-[Case 4.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:)
-
-[Case 4.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.6:)
-
-[Case 4.7](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.7:)
-
-[Case 4.9](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.9:)
-
-[Case 4.11](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.11:)
-
-[Case 4.13](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.13:)
-
