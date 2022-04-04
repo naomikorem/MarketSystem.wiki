@@ -24,11 +24,11 @@
 
 | | Scenario Description | Input | Expected Output|
 |---|---|---|---|
-|Good Case |The first store owner reopens it's closed store. | The id x of the store that the owner wants to reopen| The system returns corresponding message to all the owners and managers of the store - The store x is reopened.|
+|Good Case |The System manager cancels the subscription of one of the subscribed users | The id x of the subscriber that the owner wants to cancel his membership | The system returns successful message to the system manager, and sends corresponding Notification to the relevant user.|
 |Bad Case |The first store owner tries to reopen one of it's stores that is closed permanently. | The id x of the store that the owner wants to close| The system return error message to the owner - Could not open the store x.|
 
 **Matching use case page:**
-[Use Case 1.5.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.3-:-Store-owner-receives-notification-when-the-store-reopens)
+[Use Case 1.5.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.4-:-Unsubscribe-user-by-system-manager-choice)
 
 | | Scenario Description | Input | Expected Output|
 |---|---|---|---|
