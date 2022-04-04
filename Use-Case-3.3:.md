@@ -2,14 +2,18 @@
 
 **Actors:** Subscribed user.
 
-**Pre conditions:** user is logged in.
+**Pre conditions:** 
+User is logged in.
+Product was purchased by the user.
 
 **Parameters:** 
+Product and product rating.
 
 **Post conditions:**
+None.
 
 **Sequence of events:**
-1. 
+1. User chooses a product 
 
 **Acceptance Test:**
 
