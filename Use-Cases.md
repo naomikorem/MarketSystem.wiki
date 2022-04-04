@@ -2,7 +2,7 @@
 
 [Case 1.1 - Initialize the system](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1---Initialize-The-System)
 
-[Case 1.2 - Edit external service]()
+[Case 1.2 - Edit external service](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2---Edit-external-service)
 
 [Case 1.5 - Real time notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5---Real-Time-Notifications)
 
