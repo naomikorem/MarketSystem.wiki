@@ -6,4 +6,4 @@
 
 [Use Case 1.5.4 - Unsubscribe store owner and notify him](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.4---Unsubscribe-store-owner-and-notify-him)
 
-[Use Case 1.5.5 - Subscriber receives message]()
+[Use Case 1.5.5 - Subscriber receives message](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.5---Subscriber-receives-message)
