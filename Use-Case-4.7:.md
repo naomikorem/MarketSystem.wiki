@@ -2,7 +2,7 @@
 
 **Actors:** Store owner.
 
-**Pre conditions: **
+**Pre conditions:**
 User is logged in.
 The user owns the store of which they want to .
 The user that shall be promoted to store owner should be registered to the system and not already be an owner of the store.
