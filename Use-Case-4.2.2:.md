@@ -24,6 +24,7 @@ The store purchase / discount policy changed for the relevant items accordingly 
 
 **Acceptance Test:**
 
-Good case:
-
-Bad case:
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | ---| ---| --- |
+|sad scenario | ---| ---| --- |
