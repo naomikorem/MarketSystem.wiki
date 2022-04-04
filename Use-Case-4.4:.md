@@ -37,6 +37,7 @@ The store purchase / discount policy changed accordingly to the store's owner in
 
 Acceptance Test:
 
-Good case:
-
-Bad case:
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | ---| ---| --- |
+|sad scenario | ---| ---| --- |
