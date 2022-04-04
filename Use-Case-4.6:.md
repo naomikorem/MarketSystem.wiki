@@ -4,8 +4,8 @@
 
 **Pre conditions:** 
 
-1.User is logged in and own the given store. 
-2.The manager given to us to appoint isn't a owner of the given store.
+1. User is logged in and own the given store. 
+2. The manager given to us to appoint isn't a owner of the given store.
 
 **Parameters:** store id, the new manager to appoint info.
 
