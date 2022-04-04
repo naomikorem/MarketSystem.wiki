@@ -6,7 +6,7 @@ Initialization of the Market system.
 
 Admin user, External payment services, External supply services.
 
-**Pre conditions **
+**Pre conditions**
 
 **Parameters**
 
