@@ -4,6 +4,8 @@
 
 [Case 1.2 - Edit external service](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2---Edit-external-service)
 
+[Case 1.3 - Purchase](https://github.com/naomikorem/MarketSystem/wiki/Case-1.3-:-Purchase)
+
 [Case 1.5 - Real time notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5-:-Real-Time-Notifications)
 
 [Case 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications) 
