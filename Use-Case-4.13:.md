@@ -19,7 +19,7 @@ The promoted user is now an owner of the given store.
 2. An error occurs "No accesses"
 
 Acceptance Test:
-
-Good case:
-
-Bad case:
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | ---| ---| --- |
+|sad scenario | ---| ---| --- |
