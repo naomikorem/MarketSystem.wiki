@@ -5,7 +5,7 @@ If the user is not logged in to the system, the messages will be saved and he wi
 
 **Actors** 
 
-Subscribed user.
+Two different subscribed users.
 
 **Pre conditions**
 
