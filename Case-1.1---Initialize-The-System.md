@@ -18,3 +18,5 @@ None.
 **Post conditions** 
 
 **Sequence of events**
+1. Registration of Admin user (will elaborate in another user case) // TODO
+2. 
