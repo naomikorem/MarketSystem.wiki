@@ -1,18 +1,17 @@
-Description: Initialization of the Market system.
+**Description** 
 
-Actors: Admin user, External payment services, External supply services.
+Initialization of the Market system.
 
-Pre conditions: 
+**Actors** 
 
-Parameters: None.
+Admin user, External payment services, External supply services.
 
-Post conditions: 
+**Pre conditions **
 
-Sequence of events:
+**Parameters**
 
+None.
 
-Acceptance Test:
+**Post conditions** 
 
-Good case:
-
-Bad case:
+**Sequence of events**
