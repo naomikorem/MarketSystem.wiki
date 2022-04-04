@@ -15,7 +15,7 @@ The user purchases his shopping cart contents according to the policy and discou
 
 **Parameters**
 
-The user (with his Shopping cart, Address, Payment details)
+The user (with his shopping cart, address, payment details)
 
 **Post conditions** 
 
