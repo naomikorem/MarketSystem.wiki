@@ -1,0 +1,38 @@
+**Description** 
+
+When someone in the market system decides to close a store (until further notice), The store owner receives a notification about it. 
+If the owner is not logged in to the system, the messages will be saved and he will receive them when he'll enter the market. 
+
+**Actors** 
+
+Store Owner (Subscribed user), Subscribed user (Store Opener or System Manager), Store.
+
+**Pre conditions**
+
+1. The Store is available and active.
+
+**Parameters**
+
+1. The id of the store that the system manager/store owner wants to close.
+
+**Post conditions** 
+
+1. The store is not available to subscribers that aren't the store owners or system managers. Regular visitors can't look for information about the store.
+2. The store owners and store managers are still subscribes in the market system.
+
+**Sequence of events**
+
+1. store owner/system manager gets the instance of the store that he want to close by it's ID.
+2. The store owner/system manager closes the store (by changing the value of a field).
+
+**Alternative flows**
+
+1. ID of not existing store.
+   
+   1.1. send an appropriate error message.
+2. ID of a closed store
+
+   2.1 send an appropriate error message.
+3. The store owners and store managers are not logged in to the system (will elaborate in another use case). // to do
+   
+
