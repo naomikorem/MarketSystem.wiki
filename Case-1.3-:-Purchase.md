@@ -28,8 +28,11 @@ The external service was added to the system
 3. For each basket in the shopping cart:
  
    3.1. The system checks that the basket follows the purchase rules of the store's purchase policy.
+
    3.2. The system checks if all the products in the basket are available at that moment.
+
    3.3. The user chooses the purchase type according to the available purchase types in the store's purchase policy.
+
    3.4. The system computes the price of the basket contents according to the store's discount policy and types
 4. The system computes the total price of the user's shopping cart
 5. The user chooses the payment service and inserts payment details
