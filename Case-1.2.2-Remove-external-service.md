@@ -8,7 +8,7 @@ external services.
 
 **Pre conditions**
 
-1. There are least two connections to that type of service.
+There are least two connections to that type of service.
 
 **Parameters**
 
