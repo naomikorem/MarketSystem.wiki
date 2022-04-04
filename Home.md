@@ -1,4 +1,5 @@
 **Glossary:**
+
 [Market System Glossary](https://github.com/naomikorem/MarketSystem/wiki/Glossary)
 
 **Version 0 :**
