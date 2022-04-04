@@ -2,6 +2,8 @@
 
 [Case 1.1 - Initialize the system](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1---Initialize-The-System)
 
+[Case 1.2 - Add external service]()
+
 **Use Case 3 :**
 
 [Case 3.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:)
