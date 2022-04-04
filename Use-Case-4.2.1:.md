@@ -24,6 +24,7 @@ The store purchase / discount role changed accordingly to the store's owner inpu
 
 **Acceptance Test:**
 
-Good case:
-
-Bad case:
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | ---| ---| --- |
+|sad scenario | ---| ---| --- |
