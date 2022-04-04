@@ -1,7 +1,23 @@
 | | Scenario Description | Input | Expected Output|
 |---|---|---|---|
-|Good Case |Initialize the components of the system. | None | The system return success message.|
-|Bad Case |The system crashed. One of the components could not be initialized.| None| The system return error message - Couldn't initialize the system.|
+|Good Case |A guest user buys an item from a specific store and the purchase process ends successfully. | The id of the item x which is one of the items in store i | The system returns corresponding message to the store owner - The item x was purchased from store i.|
+|Bad Case |A guest tries to buy more than the allowed amount of a specific item. | The id of the item x| The system return error message - Unsuccessful purchase.|
 
 **Matching use case page:**
-[Use Case 1.5.1](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1-:--Initialize-The-System)
+[Use Case 1.5.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.1-:-Store-owner-receives-notification-when-buying-an-item)
+
+| | Scenario Description | Input | Expected Output|
+|---|---|---|---|
+|Good Case |The first store owner closes it's store. | The id x of the store that the owner wants to close | The system returns corresponding message to all the owners and managers of the store - The store x is closed.|
+|Bad Case |The first store owner closes one of it's stores that is already closed. | The id x of the store that the owner wants to close| The system return error message to the owner - Could not close the store x.|
+
+**Matching use case page:**
+[Use Case 1.5.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.1-:-Store-owner-receives-notification-when-buying-an-item)
+
+| | Scenario Description | Input | Expected Output|
+|---|---|---|---|
+|Good Case |The first store owner reopens it's closed store. | The id x of the store that the owner wants to reopen| The system returns corresponding message to all the owners and managers of the store - The store x is reopened.|
+|Bad Case |The first store owner tries to reopen one of it's stores that is closed permanently. | The id x of the store that the owner wants to close| The system return error message to the owner - Could not open the store x.|
+
+**Matching use case page:**
+[Use Case 1.5.3](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.1-:-Store-owner-receives-notification-when-buying-an-item)
