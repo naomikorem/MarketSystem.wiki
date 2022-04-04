@@ -6,11 +6,11 @@
 
 **Parameters:** store id, name of product, amount to remove.
 
-**Post conditions:** The amount of the product in the storage increases according to the data given by the user.
+**Post conditions:** The amount of the product in the storage decreases according to the data given by the user.
 
 **Sequence of events:**
 1. The logged in user sends a request to do a storage management to a wanted store he own, given a product and an amount.
-2. The amount of the product in the storage increases according to the data given by the user.
+2. The amount of the product in the storage decreases according to the data given by the user.
 
 **Alternative sequence of events:**
 1. The logged in user sends a request to do a storage management to a wanted store he doesn't own.
