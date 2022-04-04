@@ -1,1 +1,3 @@
 **Use Case 3 :**
+
+[Case 3.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:)
