@@ -16,7 +16,7 @@ An external service
 
 **Post conditions** 
 
-1. The external service was added to the system 
+The external service was added to the system 
 
 **Sequence of events**
 
