@@ -14,6 +14,7 @@ The user purchases his shopping cart contents according to the policy and discou
 2. The address of the user is known and valid
 
 **Parameters**
+
 The user (with his Shopping cart, Address, Payment details)
 
 **Post conditions** 
