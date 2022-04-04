@@ -2,7 +2,7 @@
 
 **Actors:** Store owner.
 
-**Pre conditions: **
+**Pre conditions:**
 User is logged in and owns the store of which they want to get the information.
 
 **Parameters:** store identifier.
