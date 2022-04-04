@@ -22,6 +22,7 @@
 
 **Acceptance Test:**
 
-Good case:
-
-Bad case:
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | ---| ---| --- |
+|sad scenario | ---| ---| --- |
