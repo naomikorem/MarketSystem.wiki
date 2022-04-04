@@ -20,6 +20,7 @@ The promoted user is now an owner of the given store.
 
 Acceptance Test:
 
-Good case:
-
-Bad case:
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | ---| ---| --- |
+|sad scenario | ---| ---| --- |
