@@ -25,3 +25,11 @@
 
 [Case 4.13](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.13:)
 
+**Use case 5:**
+
+[Case 5](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-5:)
+
+**Use case 6:**
+
+[Case 6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6:)
+
