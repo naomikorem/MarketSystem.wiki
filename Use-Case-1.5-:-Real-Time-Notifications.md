@@ -1,4 +1,4 @@
-[Case 1.5.1 - Store owner receives notification when buying item](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.1---Store-owner-receives-notification-when-buying-item)
+[Case 1.5.1 - Store owner receives notification when buying item](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.1-:-Store-owner-receives-notification-when-buying-item)
 
 [Case 1.5.2 - Store owner receives notification when the store closes](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.2---Store-owner-receives-notification-when-the-store-closes)
 
