@@ -1,0 +1,1 @@
+Admin User - The Manager of the Market system. May be more than one system manager.
