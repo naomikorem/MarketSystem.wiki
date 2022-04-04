@@ -1,7 +1,7 @@
-| | Senerio Description | Input | Expected Output|
+| | Scenario Description | Input | Expected Output|
 |---|---|---|---|
-|Good Case | a | a | a|
-|Bad Case |a|a|a|
+|Good Case | Initialize the components of the system. | None | The system return success message.|
+|Bad Case |The system crashed. One of the components could not be initialized.| None| The system return error message - Couldn't initialize the system.|
 
 **Matching use case page:**
 [Use Case 1.1](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1-:--Initialize-The-System)
