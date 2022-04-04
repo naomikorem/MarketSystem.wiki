@@ -33,5 +33,5 @@
 
 **Use case 6:**
 
-[Case 6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6:)
+[Case 6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4:)
 
