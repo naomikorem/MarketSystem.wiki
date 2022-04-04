@@ -1,1 +1,1 @@
-Use Cases number 3 :
+**Use Case 3 :**
