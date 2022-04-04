@@ -1,4 +1,5 @@
-**Use Case 1 :**
+**Version 0 :**
+* [Use Cases](https://github.com/naomikorem/MarketSystem/wiki/Use-Cases)
 
 **Use Case 3 :**
 
