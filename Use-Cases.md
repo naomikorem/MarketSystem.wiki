@@ -12,7 +12,7 @@
 
 **Use Case 3 :**
 
-[Case 3.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:)
+[Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
 
 [Case 3.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:)
 
