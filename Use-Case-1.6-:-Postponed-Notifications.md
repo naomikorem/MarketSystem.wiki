@@ -1,38 +1,29 @@
 **Description** 
 
-When the store first owner (The one that opened the store in the first place) decides to reopen a store, The other store owners and store managers receive a notification about it. 
-If the one of the owners or managers is not logged in to the system, the messages will be saved and he will receive them when he'll enter the market. 
-
+When a subscribed user is not logged into the system, all the messages that he receives are saved and will be displayed to him right after the entry to the market system with his subscription.
 **Actors** 
 
-Store Owner (Subscribed user, The store Opener), Store.
+Subscribed user, Notification
 
 **Pre conditions**
 
-The Store is closed but not permanently closed (Meaning the store is not active).
+The subscribed user must be logged in to the system.
 
 **Parameters**
 
-The id of the store that the store owner wants to close.
+None.
 
 **Post conditions** 
 
-The store is available to all users in the market system.
+None.
 
 **Sequence of events**
 
-1. store owner gets the instance of the store that he want to open by it's ID.
-2. The store owner opens the store (by changing the value of a field).
-3. The other store owners and managers receive a message that the store is open now.
+1. Subscribed user enters the market system by login option.
+2. The system checks the saved Notifications of the current logged in user.
+3. The system displays the Notifications to the user.
 
 **Alternative flows**
 
-1. ID of not existing store.
-   
-   1.1. send an appropriate error message.
-2. ID of a permanently closed store
-
-   2.1 send an appropriate error message.
-3. One of the store owners or store managers is not logged in to the system (will elaborate in another use case). // to do
-   
+None. User that is not a subscriber will not receive old Notifications.
 
