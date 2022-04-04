@@ -11,15 +11,21 @@ The user purchases his shopping cart contents according to the policy and discou
 **Pre conditions**
 
 1. The shopping cart of the user is not empty
-2. 
+2. The address of the user is known and valid
 
 **Parameters**
 
-An external service
+1. Shopping cart of the user
+2. Address of the user
+3. Payment details
 
 **Post conditions** 
 
-The external service was added to the system 
+1. Shopping cart of the user is empty
+2. The purchased items passed from the store to the user's address
+3. The user paid the total amount of money 
+4. The relevant stores received the money that they deserve
+5. The purchase is saved in the system
 
 **Sequence of events**
 
@@ -44,8 +50,18 @@ The external service was added to the system
 
 **Alternative flows**
 
-1. Some details are not valid.
+1. The user's shopping cart is empty
    
    1.1. send an appropriate error message.
 
-   1.2. enable to try fixing those details.
+2. User's basket not follows the purchase rules of some store's purchase policy.
+
+   2.1 send an appropriate error message.
+
+3. Some products in the basket are not available at that moment.
+
+   3.1 send an appropriate error message.
+
+4. Some error occurred during charging through external payment service. 
+
+   4.1 send an appropriate error message.
