@@ -31,10 +31,13 @@ None.
 **Alternative flows**
 
 1. Unsuccessful connection to all of the external payment services.
+   
    1.1. send an appropriate error message.
 2. Unsuccessful connection to all of the external supply services.
+   
    2.1. send an appropriate error message.
 3. The admin user could not register to the system.
+   
    3.1 send an appropriate error message.
    3.2 enable to try again.
 
