@@ -6,6 +6,6 @@
 
 [Case 1.5.4 - Unsubscribe user by system manager choice](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.4-:-Unsubscribe-user-by-system-manager-choice)
 
-[Case 1.5.5 - Subscriber receives message](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.5---Subscriber-receives-message)
+[Case 1.5.5 - Unsubscribe user by closing his store permanently](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.5-:-Unsubscribe-user-by-closing-his-store-permanently)
 
 [Case 1.5.6 - Subscriber receives message](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.6-:-Subscriber-receives-message)
