@@ -18,6 +18,10 @@ None.
 
 **Post conditions** 
 
+1. The system has at least one manager (Admin user)
+2. The system has at least one relation with payment services.
+3. The system has at least one relation with supply services.
+
 **Sequence of events**
 
 1. System connects to the external services (payment and supply services).
@@ -28,7 +32,6 @@ None.
 
 1. Unsuccessful connection to all of the external payment services.
    1.1. send an appropriate error message.
-
 2. Unsuccessful connection to all of the external supply services.
    2.1. send an appropriate error message.
 3. The admin user could not register to the system.
