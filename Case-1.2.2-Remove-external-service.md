@@ -21,8 +21,9 @@ An external service
 
 **Sequence of events**
 1. The system checks if there are at least two connection to that type of service
-2. The system asks for the new external service details.
+2. The system asks for the external service details.
 3. The system checks if this external service exits (was added to the system previously)
+4. The system returns a success message
 
 **Alternative flows**
 
