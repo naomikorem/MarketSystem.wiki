@@ -6,6 +6,8 @@
 
 [Case 1.5 - Real time notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5-:-Real-Time-Notifications)
 
+[Case 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications) 
+
 **Use Case 3 :**
 
 [Case 3.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:)
