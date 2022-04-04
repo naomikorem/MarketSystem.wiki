@@ -1,36 +1,37 @@
-**Description:** Changing permissions of store owner.
+**Description:** Changing permissions of store manager.
 
 **Actors:** Store owner.
 
-**Pre conditions:**
+**Pre conditions: **
 User is logged in.
-The user owns the store of which they want to .
-The user that shall be promoted to store owner should be registered to the system and not already be an owner of the store.
+The user is a store owner.
+The target user is a manager of the store assigned by the requesting user.
 
-**Parameters:** store identifier, user identifier of the promoted user.
+**Parameters:** store identifier, user identifier of the target manager, a non empty list of the new permissions of the target manager.
 
 **Post conditions:**
-The promoted user is now an owner of the given store.
-
-The store purchase / discount policy changed accordingly to the store's owner input.
+The target manager permissions are updated according to the input.
 
 **Sequence of events:**
 
-1. The store owner sends a request to assign a new store owner.
-2. The new store owner is set and now has new permissions in the store.
+1. The store owner sends a request to update a store manager's permissions.
+2. The specified store manager's permissions are updated.
 
 **Alternative Sequence Of Events:**
 1. No user with the given user identifier exists.
-   i. The store owner sends a request to assign a non existing user to the store owner role.
+   i. The store owner sends a request to update the permissions of a non existing user.
    ii. The system returns a matching error message to the user.
-2. The target user is already the store's owner.
-   i. The store owner sends a request to assign a user that is already the store's owner, to be the store's owner.
+2. The target user is not a store manager.
+   i. The store owner sends a request to modify the permission of a user that is not a store manager.
    ii. The system returns a matching error message to the user.
 3. The requesting user is not the store's owner.
-   i. A user sends a request to promote another user to be the owner of a store they don't own.
+   i. A user sends a request to modify another user's permissions of a store they don't own.
    ii. The system denies the request and returns a matching error message.
-4. The requesting user tries to assign another user to be the owner of a non-existing store.
+4. The requesting user tries to modify the permissions of another user to a non-existing store.
    i. The requesting user sends a request with a non existing store identifier.
+   ii. The system returns a matching error message to the requesting user.
+5. A store owner sends a reuqest to modify the permissions of a manager that was assigned by a different store owner.
+   i. The requesting user sends a request to modify the permissions of a manager that was assigned by a different store owner.
    ii. The system returns a matching error message to the requesting user.
 
 
