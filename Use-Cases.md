@@ -1,4 +1,5 @@
 **Use Case 1 :**
+
 [Case 1.1 - Initialize the system](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1---Initialize-The-System)
 
 **Use Case 3 :**
