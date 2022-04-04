@@ -9,6 +9,7 @@ The system contains at least one system manager after the initialization.
 Admin user (System Manager), External payment services, External supply services.
 
 **Pre conditions**
+
 None.
 
 **Parameters**
@@ -18,5 +19,19 @@ None.
 **Post conditions** 
 
 **Sequence of events**
-1. Registration of Admin user (will elaborate in another user case) // TODO
-2. 
+
+1. System connects to the external services (payment and supply services).
+2. Registration of Admin user (will elaborate in another user case) // TODO
+3. The system returns a success message
+
+**Alternative flows**
+
+1. Unsuccessful connection to all of the external payment services.
+   1.1. send an appropriate error message.
+
+2. Unsuccessful connection to all of the external supply services.
+   2.1. send an appropriate error message.
+3. The admin user could not register to the system.
+   3.1 send an appropriate error message.
+   3.2 enable to try again.
+
