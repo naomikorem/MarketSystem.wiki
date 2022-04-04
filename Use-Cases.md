@@ -4,6 +4,8 @@
 
 [Case 1.2 - Edit external service]()
 
+[Case 1.5 - Real time notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5---Real-Time-Notifications)
+
 **Use Case 3 :**
 
 [Case 3.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:)
