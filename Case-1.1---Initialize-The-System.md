@@ -39,5 +39,6 @@ None.
 3. The admin user could not register to the system.
    
    3.1 send an appropriate error message.
+
    3.2 enable to try again.
 
