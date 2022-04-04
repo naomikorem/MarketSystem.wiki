@@ -28,6 +28,7 @@ An external service new details and identifiers
 1. The external service connection is not exist in the system
 
    1.1. send an appropriate error message.
+
    1.2. enable to try again.
 
 2. Some details are not valid.
