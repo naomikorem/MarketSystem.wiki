@@ -29,4 +29,5 @@ An external service
 1. Some details are not valid.
    
    1.1. send an appropriate error message.
+
    1.2. enable to try fixing those details.
