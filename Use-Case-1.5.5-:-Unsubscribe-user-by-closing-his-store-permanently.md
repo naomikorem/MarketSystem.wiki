@@ -27,9 +27,12 @@ The ID of the store that the system manager wants to permanently close.
 
 **Alternative flows**
 
-1. Unsuccessful Payment
-   
-   1.1. send an appropriate error message to the client (No need to send notification to the store owner).
-2. The store owner is not logged in to the system (will elaborate in another use case). // to do
+1. ID of not existing store.
+
+   1.1. send an appropriate error message.
+
+2. ID of a closed store
+
+   2.1 send an appropriate error message.
    
 
