@@ -22,7 +22,7 @@ The ID of the store that the system manager wants to permanently close.
 **Sequence of events**
 
 1. System manager enters the ID of the store that he wants to close.
-2. The instance of the store contains the store's owners and managers. go through all those users and remove their subscription (like shown in [use case 1.5.4]() )
+2. The instance of the store contains the store's owners and managers. go through all those users and remove their subscription (like shown in [use case 1.5.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.4-:-Unsubscribe-user-by-system-manager-choice) )
 3. print appropriate message to the unsubscribed user.
 
 **Alternative flows**
