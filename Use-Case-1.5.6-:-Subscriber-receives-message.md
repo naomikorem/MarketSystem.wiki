@@ -1,1 +1,33 @@
-dsb
+**Description** 
+
+A subscribed user can receive messages from other subscribed user, like complains, questions, item reviews and messages that contains answers or information from the system manager
+If the user is not logged in to the system, the messages will be saved and he will see them when he enters the market.
+
+**Actors** 
+
+Subscribed user
+**Pre conditions**
+
+None.
+
+**Parameters**
+
+username of the subscriber that will receive the message.
+**Post conditions** 
+
+None.
+
+**Sequence of events**
+
+1. The sender of the message creates a Notification object with his details and the username of the subscriber that he wants to receive the message. 
+2. The system prints appropriate message to the subscribed user that contains the information about the sender of the message.
+
+**Alternative flows**
+
+1. Username that doesn't exist in the market system.
+
+   1.1. print appropriate error message
+
+   1.2. allow the sender to try again with other username
+   
+
