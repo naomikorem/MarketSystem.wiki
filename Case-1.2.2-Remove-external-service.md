@@ -20,9 +20,9 @@ An external service
 2. The system has at least one connection to that type of service.
 
 **Sequence of events**
-
-1. The system asks for the new external service details.
-2. The system checks if this external service exits (was added to the system previously)
+1. The system checks if there are at least two connection to that type of service
+2. The system asks for the new external service details.
+3. The system checks if this external service exits (was added to the system previously)
 
 **Alternative flows**
 
@@ -31,3 +31,7 @@ An external service
    1.1. send an appropriate error message.
 
    1.2. enable to try again.
+
+2. The system has no more than one connection to that type of service.
+
+   2.1 send an appropriate error message (Cannot remove because the system must have at least one connection in every single moment).
