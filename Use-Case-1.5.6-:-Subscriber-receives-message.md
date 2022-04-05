@@ -14,6 +14,7 @@ None.
 **Parameters**
 
 username of the subscriber that will receive the message.
+
 **Post conditions** 
 
 None.
@@ -30,5 +31,7 @@ None.
    1.1. print appropriate error message
 
    1.2. allow the sender to try again with other username
+
+2. One of the store owners or store managers is not logged in to the system (will elaborate in [use case 1.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications)).
    
 
