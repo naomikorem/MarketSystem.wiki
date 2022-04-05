@@ -33,6 +33,6 @@ The store is available to all users in the market system.
 2. ID of a permanently closed store
 
    2.1 send an appropriate error message.
-3. One of the store owners or store managers is not logged in to the system (will elaborate in another use case). // to do
+3. One of the store owners or store managers is not logged in to the system (will elaborate in [use case 1.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications)).
    
 
