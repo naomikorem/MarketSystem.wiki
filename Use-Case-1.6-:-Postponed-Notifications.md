@@ -1,6 +1,7 @@
 **Description** 
 
 When a subscribed user is not logged into the system, all the messages that he receives are saved and will be displayed to him right after the entry to the market system with his subscription.
+
 **Actors** 
 
 Subscribed user, Notification
