@@ -5,6 +5,7 @@ The system manager can unsubscribe a subscriber from the system. The user that i
 **Actors** 
 
 System manager (Subscribed user), Subscribed user.
+
 **Pre conditions**
 
 None.
