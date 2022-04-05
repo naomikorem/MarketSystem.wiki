@@ -2,7 +2,7 @@
 
 [Case 1.5.2 - Store owners and managers receives notification when the store closes](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.2-:-Store-owners-and-managers-receives-notification-when-the-store-closes)
 
-[Case 1.5.3 - Store owners and managers receives notification when the store reopens](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.3-:-Store-owners-and-managers-receives-notification-when-the-store-reopens)
+[Case 1.5.3 - Store owners and managers receives notification when the store reopens](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.3-:-Store-owners-and-managers-receive-notification-when-the-store-reopens)
 
 [Case 1.5.4 - Unsubscribe user by system manager choice](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.4-:-Unsubscribe-user-by-system-manager-choice)
 
