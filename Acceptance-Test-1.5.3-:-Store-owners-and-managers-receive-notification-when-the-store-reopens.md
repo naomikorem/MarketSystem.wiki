@@ -5,4 +5,4 @@
 |Bad Case |The first store owner tries to reopen one of it's stores that is closed permanently. | The id x of the store that the owner wants to close| The system return error message to the owner - Could not reopen the store x.|
 
 **Matching use case page:**
-[Use Case 1.5.3](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.3-:-Store-owner-receives-notification-when-the-store-reopens)
+[Use Case 1.5.3](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.5.3-:-Store-owners-and-managers-receive-notification-when-the-store-reopens)
