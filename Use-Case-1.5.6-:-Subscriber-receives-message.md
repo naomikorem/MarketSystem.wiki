@@ -25,7 +25,7 @@ None.
 
 **Alternative flows**
 
-1. Username that doesn't exist in the market system.
+1. The Username of the user that need to receive the message doesn't exist in the market system.
 
    1.1. print appropriate error message
 
