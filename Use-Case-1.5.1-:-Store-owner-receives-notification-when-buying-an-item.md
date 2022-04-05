@@ -34,6 +34,6 @@ None.
 1. Unsuccessful Payment
    
    1.1. send an appropriate error message to the client (No need to send notification to the store owner).
-2. The store owner is not logged in to the system (will elaborate in another use case). // to do
+2. The store owner is not logged in to the system (will elaborate in [use case 1.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications)). // to do
    
 
