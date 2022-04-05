@@ -33,9 +33,7 @@ The user has lost all the subscriber permissions:
 
 **Alternative flows**
 
-1. Unsuccessful Payment
-   
-   1.1. send an appropriate error message to the client (No need to send notification to the store owner).
-2. The store owner is not logged in to the system (will elaborate in another use case). // to do
+1. The username that the system manager entered doesn't exists in the system.
+   1.1. The system returns error message.
    
 
