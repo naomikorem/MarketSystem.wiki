@@ -5,4 +5,4 @@
 |Bad Case |Try to exchange with external service that exists in the system.| Details of two external services that exist in the system | The system return error message.|
 
 **Matching use case page:**
-[Use Case 1.2.2](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2.3-:-Exchange-external-service)
+[Use Case 1.2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2.3-:-Exchange-external-service)
