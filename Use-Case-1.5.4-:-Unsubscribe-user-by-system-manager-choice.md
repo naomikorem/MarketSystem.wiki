@@ -35,6 +35,7 @@ The user has lost all the subscriber permissions:
 **Alternative flows**
 
 1. The username that the system manager entered doesn't exists in the system.
+   
    1.1. The system returns error message.
    
 
