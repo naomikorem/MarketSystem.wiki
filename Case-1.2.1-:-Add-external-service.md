@@ -32,7 +32,7 @@ The external service was added to the system
 
    1.2. enable to try fixing those details.
 
-2. The external service already exists in the system
+2. The external service already has connection to the system
 
    2.1 send an appropriate error message.
 
