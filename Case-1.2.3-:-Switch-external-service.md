@@ -21,8 +21,8 @@ None.
 2. The second external service was removed from the system 
 
 **Sequence of events**
-1. [Case 1.2.1 - Add external service](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2.1---Add-external-service)
-2. [Case 1.2.2 - Remove external service](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2.2-Remove-external-service)
+1. [Case 1.2.1 - Add external service](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2.1-:-Add-external-service)
+2. [Case 1.2.2 - Remove external service](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2.2-:-Remove-external-service)
 
 **Alternative flows**
 
