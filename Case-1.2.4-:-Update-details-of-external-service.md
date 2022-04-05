@@ -16,7 +16,7 @@ An external service new details and identifiers
 
 **Post conditions** 
 
-1. The external service was updated according to new details.
+The external service was updated according to new details.
 
 **Sequence of events**
 1. the system checks that the connection to the external service exists.
