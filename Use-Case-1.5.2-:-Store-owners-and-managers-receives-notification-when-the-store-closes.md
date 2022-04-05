@@ -34,6 +34,6 @@ The id of the store that the system manager/store owner wants to close.
 2. ID of a closed store
 
    2.1 send an appropriate error message.
-3. One of the store owners or store managers is not logged in to the system (will elaborate in another use case). // to do
+3. One of the store owners or store managers is not logged in to the system (will elaborate in [use case 1.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications)). 
    
 
