@@ -31,7 +31,7 @@ The ID of the store that the system manager wants to permanently close.
 
    1.1. send an appropriate error message.
 
-2. ID of a closed store
+2. ID of a permanently closed store
 
    2.1 send an appropriate error message.
    
