@@ -17,14 +17,14 @@
 
 [Case 2.3 - Registration for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Registration)
 
-**Use Case 3:**
+### Use Case 3: Subscribed user
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
 
 [Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:-Opening-a-store)
 
 
-**Use Case 4:**
+### Use Case 4: Subscribed user 
 
 [Case 4.1 - Storage management](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
 
@@ -42,11 +42,11 @@
 
 [Case 4.13 - Getting information about purchases history in the store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.13:-Getting-information-about-purchases-history-in-the-store)
 
-**Use case 5:**
+### Use case 5: Subscribed user as a store manager 
 
 [Case 5 - Store management actions](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-5:-store-management-actions)
 
-**Use case 6:**
+### Use case 6: Subscribed user as an Admin
 
 [Case 6.4 - In-store purchase history information](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4.1:-In-store-purchase-history-information:)
 
