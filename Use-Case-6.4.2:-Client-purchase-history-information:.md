@@ -1,17 +1,28 @@
-**Description:**  Client purchase history information
+## **Description**  
 
-**Actors:** Subscribed user .
+Client purchase history information
 
-**Pre conditions:** The subscribed user is an Admin.
+## **Actors** 
 
-**Parameters:** Client identification info
+Subscribed user.
 
-**Post conditions:** Information presented to the Admin
+## **Pre conditions** 
 
-**Sequence of events:**
+The subscribed user is an Admin.
+
+## **Parameters** 
+
+Client identification info
+
+## **Post conditions** 
+
+Information presented to the Admin
+
+## **Sequence of events**
 1. The subscribed user is an Admin, the client id belongs to a subscribed user in the system.
 2. The client purchase history information is presented by chronological order and different stores.
 
-**Alternative sequence of events:**
+## **Alternative sequence of events**
 1. The subscribed user is an Admin, the client id doesn't belongs to a subscribed user in the system.
-2. An error occurs "No subscribed user with the given name exists in the market"
+
+   1.1. An error occurs "No subscribed user with the given name exists in the market"
