@@ -32,12 +32,3 @@ The store purchase / discount policy changed accordingly to the store's owner in
    i. The requesting user sends a request with a non existing store identifier.
    ii. The system returns a matching error message to the requesting user.
 
-
-
-
-Acceptance Test:
-
-|--|scenario description | input | expected output |
-|--| --- | --- | --- |
-|happy scenario | A store owner assigns a registered user who is not already the store's owner to be a store owner| store identifier, registered user identifier| The given user is also the store's owner|
-|sad scenario | The store owner assigns another owner to be a store owner| store identifier, identifier of another store owner| The system will return an error message, "You cannot assign a user who is already a store owner to be the store's owner" |
