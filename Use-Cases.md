@@ -14,14 +14,14 @@
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
 
-[Case 3.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:)
+[Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:)
 
 
 **Use Case 4:**
 
-[Case 4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:)
+[Case 4.1 - Storage management](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:)
 
-[Case 4.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.2:)
+[Case 4.2 - Changing store's policy and discount](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.2:)
 
 [Case 4.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:)
 
