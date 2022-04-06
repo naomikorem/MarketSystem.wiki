@@ -19,10 +19,3 @@
 **Alternative sequence of events:**
 1. The logged in user sends a request to do a storage management to a wanted store he own, given a product and an amount that is bigger then the maximal space in the store.
 2. An error occurs "Not enough space in storage".
-
-**Acceptance Test:**
-
-|--|scenario description | input | expected output |
-|--| --- | --- | --- |
-|happy scenario | ---| ---| --- |
-|sad scenario | ---| ---| --- |
