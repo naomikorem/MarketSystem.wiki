@@ -2,11 +2,11 @@
 
 **Actors:** Subscribed user.
 
-**Pre conditions:** user is logged in and own a store.
+**Pre conditions:** user is logged in and owns a store.
 
 **Parameters:** store id.
 
-**Post conditions:** the store is set as 'Not Active'.
+**Post conditions:** the store is set as 'Inactive'.
 
 **Sequence of events:**
 1. The subscribed user is sending a request to close the store it owns.
@@ -22,5 +22,5 @@
 
 |--|scenario description | input | expected output |
 |--| --- | --- | --- |
-|happy scenario | ---| ---| --- |
-|sad scenario | ---| ---| --- |
+|happy scenario | The store owner closes their store| store identifier| The store is set to be inactive |
+|sad scenario | A store owner tries to close a store that belongs to someone else| store identifier| The system returns a message error, "You cannot close a store that is not owned by you" |
