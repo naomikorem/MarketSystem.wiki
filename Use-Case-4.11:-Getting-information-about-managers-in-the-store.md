@@ -17,10 +17,3 @@ The promoted user is now an owner of the given store.
 **Alternative Sequence Of Events:**
 1. The subscribed user sends a request to get the information about the managers in a store it doesn't owns.
 2. An error occurs "No accesses"
-
-Acceptance Test:
-
-|--|scenario description | input | expected output |
-|--| --- | --- | --- |
-|happy scenario | Store owner retrieves information about managers in a store they own| store identifier| The managers' information is displayed to the store owner who requested it |
-|sad scenario | A store owner requests to retrieve information about managers in a store they do not own| store identifier| The system will return an error message, "You cannot retrieve information about the managers of a store you do not own" |
