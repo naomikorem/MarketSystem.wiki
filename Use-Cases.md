@@ -10,6 +10,9 @@
 
 [Case 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications) 
 
+### Use Case 2: General Guest Actions
+[Case 2.1 - Entrance](https://github.com/naomikorem/MarketSystem/wiki/Case-2.1---Entrance)
+
 **Use Case 3:**
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
