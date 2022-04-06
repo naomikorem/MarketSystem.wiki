@@ -11,7 +11,7 @@
 
 **Sequence of events:**
 1. The user enters the system.
-2. A new GustUser is created.
-3. the new GustUser assigned a new empty cart. 
-4. current user assigned to the new GustUser.
+2. A new GuestUser is created.
+3. the new GuestUser assigned a new empty cart. 
+4. current user assigned to the new GuestUser.
 
