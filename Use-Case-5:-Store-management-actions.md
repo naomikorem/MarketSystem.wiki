@@ -7,9 +7,9 @@ Store manager can perform management actions according to the permissions given 
 
 User is logged in and is a manager of the given store. 
 
-**Parameters:** None
+**Parameters:** store identifier, action to act
 
-**Post conditions:** None
+**Post conditions:** The legal action was successfully performed in the store
 
 **Sequence of events:**
 1. The store manager does an action he is allowed to do be the one the appointed him to the position.
@@ -20,6 +20,7 @@ User is logged in and is a manager of the given store.
 
 **Acceptance Test:**
 
-Good case:
-
-Bad case:
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | A manager of the given store ask to do a legal action about an existing store| store identifier, registered user identifier, an action| he legal action was successfully performed in the store|
+|sad scenario | A manager of the given store ask to do an illegal action about an existing store| store identifier, registered user identifier, an action| The system will return an error message, "The given action isn't allowed in this store by your appointee" |
