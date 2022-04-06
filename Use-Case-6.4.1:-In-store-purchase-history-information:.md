@@ -1,17 +1,28 @@
-**Description:**  In-store purchase history information
+## **Description**  
 
-**Actors:** Subscribed user .
+In-store purchase history information
 
-**Pre conditions:** The subscribed user is an Admin.
+## **Actors** 
 
-**Parameters:** Stores identification info
+Subscribed user.
 
-**Post conditions:** Information presented to the Admin
+## **Pre conditions** 
 
-**Sequence of events:**
+The subscribed user is an Admin.
+
+## **Parameters** 
+
+Stores identification info
+
+## **Post conditions** 
+
+Information presented to the Admin
+
+## **Sequence of events**
 1. The subscribed user is an Admin, the store id belongs to a store in the system.
 2. The store purchase history information is presented by chronological order.
 
-**Alternative sequence of events:**
+## **Alternative flows**
 1. The subscribed user is an Admin, the store id doesn't belongs to a store in the system.
-2. An error occurs "No store with the given id exists in the market"
+
+   1.1. An error occurs "No store with the given id exists in the market"
