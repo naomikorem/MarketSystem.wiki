@@ -2,7 +2,7 @@
 
 **Actors:** Store owner.
 
-**Pre conditions: **
+**Pre conditions:**
 User is logged in.
 The user is a store owner.
 The target user is a manager of the store assigned by the requesting user.
