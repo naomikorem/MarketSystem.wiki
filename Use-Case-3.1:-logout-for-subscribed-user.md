@@ -1,13 +1,24 @@
-**Description:** logout for subscribed user.
+**Description** 
 
-**Actors:** Subscribed user.
+logout for subscribed user.
 
-**Pre conditions:** user is logged in.
+**Actors** 
 
-**Parameters:** None.
+Subscribed user.
 
-**Post conditions:** User is logged out, his shopping-cart is saved.
+**Pre conditions** 
 
-**Sequence of events:**
+user is logged in.
+
+**Parameters** 
+
+None.
+
+**Post conditions** 
+
+User is logged out, his shopping-cart is saved.
+
+**Sequence of events**
+
 1. The logged in user sends a request to logout.
 2. The system is saving the relevant info to the database and changing the user state to a guest user.
