@@ -4,7 +4,7 @@ Active store - A shop that hasn't been closed.
 
 User - Someone that interact with the system.
 
-Visitor – A user of the system which is not logged in to the system.
+Guest user / Visitor – A user of the system which is not logged in to the system.
 
 Subscribed user / Registered user- A user that is registered to the system.
 
