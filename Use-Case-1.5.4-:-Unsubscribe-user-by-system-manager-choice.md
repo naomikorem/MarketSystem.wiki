@@ -1,20 +1,20 @@
-**Description** 
+## **Description** 
 
 The system manager can unsubscribe a subscriber from the system. The user that is not a subscriber any longer receives a notification.
 
-**Actors** 
+## **Actors** 
 
 System manager (Subscribed user), Subscribed user.
 
-**Pre conditions**
+## **Pre conditions**
 
 None.
 
-**Parameters**
+## **Parameters**
 
 The username of the subscribed user that the system manager wants to cancel his subscription.
 
-**Post conditions** 
+## **Post conditions** 
 
 The user has lost all the subscriber permissions:
 1. The user can't login/logout from the system.
@@ -26,13 +26,13 @@ The user has lost all the subscriber permissions:
 7. The user can't view his purchase history.
 8. The user can't view his personal information.
 
-**Sequence of events**
+## **Sequence of events**
 
 1. System manager enters the username of the user that he wants to cancel his membership.
 2. The user becomes unsubscribed to the market (by creating new Guest user with his details and removing the subscribed user from the market data base)
 3. print appropriate message to the unsubscribed user.
 
-**Alternative flows**
+## **Alternative flows**
 
 1. The username that the system manager entered doesn't exists in the system.
    
