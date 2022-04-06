@@ -1,23 +1,32 @@
-**Description:** Add a new manager.
+## **Description** 
 
-**Actors:** Subscribed user that owns a store.
+Add a new manager.
 
-**Pre conditions:** 
+## **Actors** 
+
+Subscribed user that owns a store.
+
+## **Pre conditions** 
 
 1. User is logged in and own the given store. 
 2. The manager given to us to appoint isn't a owner of the given store.
 
-**Parameters:** store id, the new manager to appoint info.
+## **Parameters** 
 
-**Post conditions:** the subscribed user given to us is now a manger of the given store.
+store id, the new manager to appoint info.
 
-**Sequence of events:**
+## **Post conditions** 
+
+The subscribed user given to us is now a manger of the given store.
+
+## **Sequence of events**
 1. The store owner choose the subscribed user that isn't an owner of the store.
 2. The new manager is appointed and is appearing in the list of mangers for that given store.
 3. The new manager is registered as appointed by the given user.
 
-**Alternative sequence of events:**
+## **Alternative flows**
 1. The store owner choose the subscribed user that is an owner of the store.
-2. An error occurs "a manager can't be an owner of the same shop".
+
+   1.1. An error occurs "a manager can't be an owner of the same shop".
 
 
