@@ -1,21 +1,32 @@
-**Description:** Adding products.
+## **Description** 
 
-**Actors:** Subscribed user .
+Adding products.
 
-**Pre conditions:** user is logged in, the user own a store.
+## **Actors** 
 
-**Parameters:** store id, name of product, amount to add.
+Subscribed user .
 
-**Post conditions:** The amount of the product in the storage increases according to the data given by the user.
+## **Pre conditions** 
 
-**Sequence of events:**
+user is logged in, the user own a store.
+
+## **Parameters** 
+
+store id, name of product, amount to add.
+
+## **Post conditions** 
+
+The amount of the product in the storage increases according to the data given by the user.
+
+## **Sequence of events**
 1. The logged in user sends a request to do a storage management to a wanted store he own, given a product and an amount.
 2. The amount of the product in the storage increases according to the data given by the user.
 
-**Alternative sequence of events:**
+## **Alternative sequence of events**
 1. The logged in user sends a request to do a storage management to a wanted store he doesn't own.
-2. An error occurs "No accesses".
 
-**Alternative sequence of events:**
-1. The logged in user sends a request to do a storage management to a wanted store he own, given a product and an amount that is bigger then the maximal space in the store.
-2. An error occurs "Not enough space in storage".
+   1.1. An error occurs "No accesses".
+
+2. The logged in user sends a request to do a storage management to a wanted store he own, given a product and an amount that is bigger then the maximal space in the store.
+
+   2.1. An error occurs "Not enough space in storage".
