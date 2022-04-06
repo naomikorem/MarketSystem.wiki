@@ -1,34 +1,40 @@
-**Description:** Assigning a new store owner.
+## **Description** 
 
-**Actors:** Store owner.
+Assigning a new store owner.
 
-**Pre conditions:**
+## **Actors** 
+
+Store owner.
+
+## **Pre conditions**
 User is logged in and owns the store of which they want to add a new owner to.
 The user that shall be promoted to store owner should be registered to the system and not already be an owner of the store.
 
-**Parameters:** store identifier, user identifier of the promoted user.
+## **Parameters** 
 
-**Post conditions:**
+store identifier, user identifier of the promoted user.
+
+## **Post conditions**
 The promoted user is now an owner of the given store.
 
 The store purchase / discount policy changed accordingly to the store's owner input.
 
-**Sequence of events:**
+## **Sequence of events**
 
 1. The store owner sends a request to assign a new store owner.
 2. The new store owner is set and now has new permissions in the store.
 
-**Alternative Sequence Of Events:**
+## **Alternative flows**
 1. No user with the given user identifier exists.
-   i. The store owner sends a request to assign a non existing user to the store owner role.
-   ii. The system returns a matching error message to the user.
+   1.1. The store owner sends a request to assign a non existing user to the store owner role.
+   1.2. The system returns a matching error message to the user.
 2. The target user is already the store's owner.
-   i. The store owner sends a request to assign a user that is already the store's owner, to be the store's owner.
-   ii. The system returns a matching error message to the user.
+   2.1. The store owner sends a request to assign a user that is already the store's owner, to be the store's owner.
+   2.2. The system returns a matching error message to the user.
 3. The requesting user is not the store's owner.
-   i. A user sends a request to promote another user to be the owner of a store they don't own.
-   ii. The system denies the request and returns a matching error message.
+   3.1. A user sends a request to promote another user to be the owner of a store they don't own.
+   3.2. The system denies the request and returns a matching error message.
 4. The requesting user tries to assign another user to be the owner of a non-existing store.
-   i. The requesting user sends a request with a non existing store identifier.
-   ii. The system returns a matching error message to the requesting user.
+   4.1. The requesting user sends a request with a non existing store identifier.
+   4.2. The system returns a matching error message to the requesting user.
 
