@@ -21,10 +21,3 @@ The store purchase / discount policy changed for the relevant items accordingly 
 **Alternative sequence of events:**
 1.The user enters the new store purchase and discount policy, items and the identifier of the store that doesn't exist.
 2.An error occurs "Wrong shop id".
-
-**Acceptance Test:**
-
-|--|scenario description | input | expected output |
-|--| --- | --- | --- |
-|happy scenario | ---| ---| --- |
-|sad scenario | ---| ---| --- |
