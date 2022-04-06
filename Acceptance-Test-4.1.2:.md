@@ -4,4 +4,4 @@
 |sad scenario | Store owner removes a non existing product from the store| store identifier, name of a product that does not exist, amount to remove| The system returns an error message, "The product could not be found in the store" |
 
 **Matching use case page:**
-[Use Case 1.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1.2:)
+[Use Case 4.1.2](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1.2:)
