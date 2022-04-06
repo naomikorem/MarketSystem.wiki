@@ -48,6 +48,6 @@
 
 ### Use case 6: Subscribed user as an Admin
 
-[Case 6.4 - Purchase history information](https://github.com/naomikorem/MarketSystem/wiki/Use-Case6.4-:-Purchase-history)
+[Case 6.4 - Purchase history information](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4-:-Purchase-history)
 
 
