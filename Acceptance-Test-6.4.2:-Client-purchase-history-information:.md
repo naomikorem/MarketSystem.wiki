@@ -1,0 +1,5 @@
+
+|--|scenario description | input | expected output |
+|--| --- | --- | --- |
+|happy scenario | An Admin ask about an existing registered user, client purchase history information| user identifier, registered user identifier| client purchase history information for the given user|
+|sad scenario | An Admin ask about a client that doesn't exist, client purchase history information | user identifier, registered user identifier| The system will return an error message, "The given user name doesn't match any subscribed user in the system" |
