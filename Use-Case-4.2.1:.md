@@ -24,7 +24,9 @@ The store purchase / discount role changed accordingly to the store's owner inpu
 
 ## **Alternative flows**
 1. The user enters the new store purchase and discount policy and the identifier of the store that exist and the user doesn't owns it.
+
    1.1.An error occurs "You don't own the given store".
 
 2. The user enters the new store purchase and discount policy and the identifier of the store that doesn't exist.
+   
    2.1.An error occurs "Wrong shop id".
