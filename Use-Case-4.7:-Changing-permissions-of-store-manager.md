@@ -23,7 +23,7 @@ The target manager permissions are updated according to the input.
 1. The store owner sends a request to update a store manager's permissions.
 2. The specified store manager's permissions are updated.
 
-## **Alternative Sequence Of Events**
+## **Alternative flows**
 1. No user with the given user identifier exists.
    
    1.1. The store owner sends a request to update the permissions of a non existing user.
