@@ -15,6 +15,8 @@
 
 [Case 2.2 - Exit](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2---Exit)
 
+[Case 2.2 - Registration for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Registration)
+
 **Use Case 3:**
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
