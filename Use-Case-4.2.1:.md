@@ -21,10 +21,3 @@ The store purchase / discount role changed accordingly to the store's owner inpu
 **Alternative sequence of events:**
 1.The user enters the new store purchase and discount policy and the identifier of the store that doesn't exist.
 2.An error occurs "Wrong shop id".
-
-**Acceptance Test:**
-
-|--|scenario description | input | expected output |
-|--| --- | --- | --- |
-|happy scenario | ---| ---| --- |
-|sad scenario | ---| ---| --- |
