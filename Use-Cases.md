@@ -41,5 +41,5 @@
 
 **Use case 6:**
 
-[Case 6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4:)
+[Case 6.4 - In-store purchase history information](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4.1:-In-store-purchase-history-information:)
 
