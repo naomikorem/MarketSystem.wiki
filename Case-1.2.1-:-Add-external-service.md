@@ -1,30 +1,30 @@
-**Description** 
+## **Description** 
 
 This use case is valid for all types of external services (payment and supply).
 
-**Actors** 
+## **Actors** 
 
 external services.
 
-**Pre conditions**
+## **Pre conditions**
 
 None.
 
-**Parameters**
+## **Parameters**
 
 An external service
 
-**Post conditions** 
+## **Post conditions** 
 
 The external service was added to the system 
 
-**Sequence of events**
+## **Sequence of events**
 
 1. The system asks for the new external service details.
 2. The system validates the correctness of those details 
 3. The system returns a success message
 
-**Alternative flows**
+## **Alternative flows**
 
 1. Some details are not valid.
    
