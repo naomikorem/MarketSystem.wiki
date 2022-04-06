@@ -1,23 +1,23 @@
-**Description** 
+## **Description** 
 
 The user purchases his shopping cart contents according to the policy and discounts types on the relevant stores
 
-**Actors** 
+## **Actors** 
 
 1. User.
 2. External payment service
 3. Supply payment service
 
-**Pre conditions**
+## **Pre conditions**
 
 1. The shopping cart of the user is not empty
 2. The address of the user is known and valid
 
-**Parameters**
+## **Parameters**
 
 The user (with his shopping cart, address, payment details)
 
-**Post conditions** 
+## **Post conditions** 
 
 1. Shopping cart of the user is empty
 2. The purchased items passed from the store to the user's address
@@ -25,7 +25,7 @@ The user (with his shopping cart, address, payment details)
 4. The relevant stores received the money that they deserve
 5. The purchase is saved in the system
 
-**Sequence of events**
+## **Sequence of events**
 
 1. The user starts the purchase process
 2. The system checks that his shopping cart is not empty
@@ -46,7 +46,7 @@ The user (with his shopping cart, address, payment details)
 9. The system sends notifications to the store owners.
 10. The system returns success message
 
-**Alternative flows**
+## **Alternative flows**
 
 1. The user's shopping cart is empty
    
