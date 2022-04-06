@@ -9,3 +9,38 @@
 [Acceptance Tests for 1.5 - Real Time Notifications](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.5-:-Real-Time-Notifications)
 
 [Acceptance Test for 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.6-:-Postponed-Notifications)
+
+**Acceptance Tests for use case 3:**
+
+[Acceptance Test for Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.1:-logout-for-subscribed-user)
+
+[Acceptance Test for Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.2:-Opening-a-store)
+
+
+**Acceptance Tests for use case 4:**
+
+[Acceptance Test for Case 4.1 - Storage management](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.1:-Storage-management)
+
+[Acceptance Test for Case 4.2 - Changing store's policy and discount](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.2:-Changing-store's-policy-and-discount)
+
+[Acceptance Test for Case 4.4 - Assigning a new store owner](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.4:-Assigning-a-new-store-owner)
+
+[Acceptance Test for Case 4.6 - Add a new manager](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)
+
+[Acceptance Test for Case 4.7 - Changing permissions of store manager](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
+
+[Acceptance Test for Case 4.9 - Closing a store](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.9:-Closing-a-store)
+
+[Acceptance Test for Case 4.11 - Getting information about managers in the store](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.11:-Getting-information-about-managers-in-the-store)
+
+[Acceptance Test for Case 4.13 - Getting information about purchases history in the store](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.13:-Getting-information-about-purchases-history-in-the-store)
+
+**Acceptance Tests for use case 5:**
+
+[Acceptance Test for Case 5 - Store management actions](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-5:-store-management-actions)
+
+**Acceptance Tests for use case 6:**
+
+[Acceptance Test for Case 6.4 - In-store purchase history information](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-6.4.1:-In-store-purchase-history-information:)
+
+[Acceptance Test for Case 6.4 - Client purchase history information](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-6.4.2:-Client-purchase-history-information:)
