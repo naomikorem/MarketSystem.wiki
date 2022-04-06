@@ -12,6 +12,7 @@
 
 ### Use Case 2: General Guest Actions
 [Case 2.1 - Entrance](https://github.com/naomikorem/MarketSystem/wiki/Case-2.1---Entrance)
+[Case 2.2 - Exit](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2---Exit)
 
 **Use Case 3:**
 
