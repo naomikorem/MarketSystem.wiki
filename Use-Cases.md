@@ -14,30 +14,30 @@
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
 
-[Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:)
+[Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:-Opening-a-store)
 
 
 **Use Case 4:**
 
-[Case 4.1 - Storage management](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:)
+[Case 4.1 - Storage management](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
 
-[Case 4.2 - Changing store's policy and discount](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.2:)
+[Case 4.2 - Changing store's policy and discount](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.2:-Changing-store's-policy-and-discount)
 
-[Case 4.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:)
+[Case 4.4 - Assigning a new store owner](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:-Assigning-a-new-store-owner)
 
-[Case 4.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.6:)
+[Case 4.6 - Add a new manager](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.6:-Add-a-new-manager)
 
-[Case 4.7](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.7:)
+[Case 4.7 - Changing permissions of store manager](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.7:-Changing-permissions-of-store-manager)
 
-[Case 4.9](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.9:)
+[Case 4.9 - Closing a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.9:-Closing-a-store)
 
-[Case 4.11](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.11:)
+[Case 4.11 - Getting information about managers in the store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.11:-Getting-information-about-managers-in-the-store)
 
-[Case 4.13](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.13:)
+[Case 4.13 - Getting information about purchases history in the store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.13:-Getting-information-about-purchases-history-in-the-store)
 
 **Use case 5:**
 
-[Case 5](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-5:)
+[Case 5 - Store management actions](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-5:-store-management-actions)
 
 **Use case 6:**
 
