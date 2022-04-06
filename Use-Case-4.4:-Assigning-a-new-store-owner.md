@@ -26,15 +26,23 @@ The store purchase / discount policy changed accordingly to the store's owner in
 
 ## **Alternative flows**
 1. No user with the given user identifier exists.
+   
    1.1. The store owner sends a request to assign a non existing user to the store owner role.
+   
    1.2. The system returns a matching error message to the user.
 2. The target user is already the store's owner.
+   
    2.1. The store owner sends a request to assign a user that is already the store's owner, to be the store's owner.
+   
    2.2. The system returns a matching error message to the user.
 3. The requesting user is not the store's owner.
+   
    3.1. A user sends a request to promote another user to be the owner of a store they don't own.
+   
    3.2. The system denies the request and returns a matching error message.
 4. The requesting user tries to assign another user to be the owner of a non-existing store.
+   
    4.1. The requesting user sends a request with a non existing store identifier.
+   
    4.2. The system returns a matching error message to the requesting user.
 
