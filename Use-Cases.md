@@ -1,4 +1,4 @@
-**Use Case 1: System**
+### Use Case 1: System
 
 [Case 1.1 - Initialize the system](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1-:--Initialize-The-System)
 
