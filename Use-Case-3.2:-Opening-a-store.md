@@ -1,17 +1,27 @@
-**Description:** Opening a store.
+## **Description**
 
-**Actors:** Subscribed user.
+Opening a store.
 
-**Pre conditions:** user is logged in.
+## **Actors** 
 
-**Parameters:** store purchase/discount types, purchase/discount policy  
+Subscribed user.
 
-**Post conditions:** 
+## **Pre conditions** 
+
+user is logged in.
+
+## **Parameters** 
+
+store purchase/discount types, purchase/discount policy  
+
+## **Post conditions** 
 1. New store with the relevant data is created.
 2. The subscribed user set as the owner of the store.
 
-**Sequence of events:**
+## **Sequence of events**
 1. The user enters the required information .
 2. Create a new store.
 3. The new store is added.
 4. The user creating the store is set as the owner.  
+
+## **Alternative flows**
