@@ -1,4 +1,4 @@
-**Description:** 
+**Description:**  In-store purchase history information
 
 **Actors:** Subscribed user .
 
