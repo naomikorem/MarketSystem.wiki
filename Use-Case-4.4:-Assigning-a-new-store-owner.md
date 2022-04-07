@@ -23,7 +23,7 @@ The store purchase / discount policy changed accordingly to the store's owner in
 
 1. The store owner sends a request to assign a new store owner with the new store owner's id and store id.
 2. If the user with the received id does not exist or does not qualify to be the store's owner:
- 1. The system returns an error message to the user.
+   1. The system returns an error message to the user.
 3. Else: The new store owner is set and now has new permissions in the store.
 4. The store owner receives a success message.
 
