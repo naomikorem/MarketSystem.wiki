@@ -36,14 +36,8 @@ The info of the product in the storage change according to the data given by the
 
    2.2. The system returns a matching error message to the user.
 
-The store owner tries to change the data of on existent products in their store
+3. The store owner tries to change the data of on existent products in their store
 
    3.1. The store owner sends a request to change the data of non existent products in their store.
 
    3.2. The system returns a matching error message.
-
-The requesting user tries to assign another user to be the owner of a non-existing store.
-
-   4.1. The requesting user sends a request with a non existing store identifier.
-
-   4.2. The system returns a matching error message to the requesting user.
