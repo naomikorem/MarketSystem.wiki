@@ -17,8 +17,10 @@ store identifier.
 The promoted user is now an owner of the given store.
 
 ## **Sequence of events**
-1. The store owner sends a request to get the information about the managers in the store and their permeations.
-2. The information is available to him.
+1. The user sends a request to get the information about the managers in the store and their permissions.
+2. The system checks if the user has the permission to do so and if not then:
+   1. The system returns an error message.
+3. Else: A list of the managers and their permissions is displayed to the user.
 
 ## **Alternative flows**
 1. The subscribed user sends a request to get the information about the managers in a store it doesn't owns.
