@@ -21,6 +21,7 @@ User is logged out, his shopping-cart is saved.
 ## **Sequence of events**
 
 1. The logged in user sends a request to logout.
-2. The system is saving the relevant info to the database and changing the user state to a guest user.
+2. The system saves the user's shopping cart to the database.
+3. The system sets the user to guest user.
 
 ## **Alternative flows**
