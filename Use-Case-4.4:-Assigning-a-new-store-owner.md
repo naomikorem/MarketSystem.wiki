@@ -21,8 +21,10 @@ The store purchase / discount policy changed accordingly to the store's owner in
 
 ## **Sequence of events**
 
-1. The store owner sends a request to assign a new store owner.
-2. The new store owner is set and now has new permissions in the store.
+1. The store owner sends a request to assign a new store owner with the new store owner's id and store id.
+2. The system checks if a user with the received id exists and if it qualifies to be the store's owner
+3. The new store owner is set and now has new permissions in the store.
+4. The store owner receives a success message.
 
 ## **Alternative flows**
 1. No user with the given user identifier exists.
