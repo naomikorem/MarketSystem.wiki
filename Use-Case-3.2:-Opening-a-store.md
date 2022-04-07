@@ -19,9 +19,9 @@ store purchase/discount types, purchase/discount policy
 2. The subscribed user set as the owner of the store.
 
 ## **Sequence of events**
-1. The user enters the required information .
-2. Create a new store.
-3. The new store is added.
-4. The user creating the store is set as the owner.  
+1. The user sends a request to open a new store with the required information (discount / payment policy, store constraints).
+2. The system creates a new store with the given policies and constraints.
+3. The system sets the user to be the owner of the new store.
+4. The system saves the store to the database and returns a success message to the user.  
 
 ## **Alternative flows**
