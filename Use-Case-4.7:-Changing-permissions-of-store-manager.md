@@ -20,8 +20,14 @@ The target manager permissions are updated according to the input.
 
 ## **Sequence of events**
 
-1. The store owner sends a request to update a store manager's permissions.
-2. The specified store manager's permissions are updated.
+1. The user sends a request to change the permissions of a store manager.
+2. If the user is not a store owner:
+   1. The system returns an error message.
+3. Else: the system displays a list of the managers in the store to the user.
+4. The user chooses the manager they want to change the permissions of.
+5. The system displays the user a list of permissions and options to change them.
+6. The user changes the manager's permission as desired and confirms the change.
+7. The manager's permissions are modified accordingly and a success message is returned to the user.
 
 ## **Alternative flows**
 1. No user with the given user identifier exists.
