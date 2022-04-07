@@ -13,7 +13,7 @@ the user searched for products.
 
 price range(opt.), product rating(opt.), Category(opt.), store rating(opt.).
 ## **Post conditions**
-The user gets all available products that answer the given description.
+The user gets all available products that answer the given filters.
 
 ## **Sequence of events**
 1. The user sends a request for filtering the results.
