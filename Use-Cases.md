@@ -1,4 +1,4 @@
-### Use Case 1: System
+## Use Case I: System
 
 [Case 1.1 - Initialize the system](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1-:--Initialize-The-System)
 
@@ -10,6 +10,7 @@
 
 [Case 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-1.6-:-Postponed-Notifications) 
 
+## Use Case II: Users
 ### Use Case 2: General Guest Actions
 [Case 2.1 - Entrance](https://github.com/naomikorem/MarketSystem/wiki/Case-2.1---Entrance)
 
