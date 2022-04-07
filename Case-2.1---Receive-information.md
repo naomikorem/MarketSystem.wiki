@@ -14,7 +14,7 @@ none.
 store identifier (opt.).
 
 ## **Post conditions**
-The promoted user is now an owner of the given store.
+The user got all active stores, then all available products of a given store.
 
 ## **Sequence of events**
 1. The user sends a request to get the stores.
