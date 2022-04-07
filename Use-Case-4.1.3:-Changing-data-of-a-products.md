@@ -26,24 +26,24 @@ The info of the product in the storage change according to the data given by the
 
 1. The user requests to modify products of a store they do not own.
 
-1.1. The user sends a request to change the data of products in a store they do not own
+   1.1. The user sends a request to change the data of products in a store they do not own
 
-1.2. The system returns a matching error message to the user.
+   1.2. The system returns a matching error message to the user.
 
 2. The user sends a request to change modify the data of products in a store that does not exist.
 
-2.1. The store owner sends a request to change products data with an identifier of a store that does not exist.
+   2.1. The store owner sends a request to change products data with an identifier of a store that does not exist.
 
-2.2. The system returns a matching error message to the user.
+   2.2. The system returns a matching error message to the user.
 
 The store owner tries to change the data of on existent products in their store
 
-3.1. The store owner sends a request to change the data of non existent products in their store.
+   3.1. The store owner sends a request to change the data of non existent products in their store.
 
-3.2. The system returns a matching error message.
+   3.2. The system returns a matching error message.
 
 The requesting user tries to assign another user to be the owner of a non-existing store.
 
-4.1. The requesting user sends a request with a non existing store identifier.
+   4.1. The requesting user sends a request with a non existing store identifier.
 
-4.2. The system returns a matching error message to the requesting user.
+   4.2. The system returns a matching error message to the requesting user.
