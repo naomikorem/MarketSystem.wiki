@@ -12,16 +12,26 @@
 
 ## Use Case II: Users
 ### Use Case 1: General Guest Actions
-[Case 1.1 - Entrance](https://github.com/naomikorem/MarketSystem/wiki/Case-2.1---Entrance)
+[Case 1.1 - Entrance](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1---Entrance)
 
-[Case 1.2 - Exit](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2---Exit)
+[Case 1.2 - Exit](https://github.com/naomikorem/MarketSystem/wiki/Case-1.2---Exit)
 
-[Case 1.3 - Registration for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Registration)
+[Case 1.3 - Registration for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Case-1.3---Registration)
 
-[Case 1.4 - Log In](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4---Log-In)
+[Case 1.4 - Log In](https://github.com/naomikorem/MarketSystem/wiki/Case-1.4---Log-In)
 
 ### Use Case 2: Purchase Guest Actions
+[Case 2.1 -  Receive information](https://github.com/naomikorem/MarketSystem/wiki/Case-2.1---Receive-information)
 
+[Case 2.2.1 - Search for products](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.1---Search-for-products)
+
+[Case 2.2.2 - filter the results](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.2---filter-the-results)
+
+[Case 2.3 - Save products in the user's shopping basket](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
+
+[Case 2.4.1 - View the contents of the shopping cart](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.1---View-the-contents-of-the-shopping-cart)
+
+[Case 2.4.2 - Making changes to the shopping cart contents](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
 
 ### Use Case 3: Subscribed user
 
