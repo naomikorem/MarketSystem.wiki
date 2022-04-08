@@ -1,20 +1,20 @@
 
-## **Description:** 
+## **Description** 
 first entrance.
 
-##**Actors:** 
+## **Actors** 
  User .
 
-##**Pre conditions:**
+## **Pre conditions**
  none.
 
-##**Parameters:** 
+## **Parameters** 
 none.
 
-##**Post conditions:**
+## **Post conditions**
  The user is defined as a guest and has an empty shopping cart.
 
-**Sequence of events:**
+## **Sequence of events**
 1. The user enters the system.
 2. A new GuestUser is created.
 3. the new GuestUser assigned a new empty cart. 
