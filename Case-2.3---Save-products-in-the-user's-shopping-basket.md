@@ -13,7 +13,7 @@ none.
 
 store identifier, product name.
 ## **Post conditions**
-The product is in the user's basket of relent store. 
+The product is in the user's basket of relevant store. 
 
 ## **Sequence of events**
 1. The user sends a request for saving a product in to their shopping cart. 
