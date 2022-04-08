@@ -12,7 +12,7 @@ none.
  email, password.  
 
 ## **Post conditions** 
-1. New subscribed user with the relevant data is created.
+the user is identified as a subscribed user.
 
 ## **Sequence of events**
 1. The user enters the required information .
