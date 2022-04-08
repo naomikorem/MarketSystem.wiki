@@ -34,9 +34,9 @@ The legal action was successfully performed in the store
 
 2. The subscribed user doesn't own the given store.
 
-  2.1 The system notify him that "You don't own the given store"
+   2.1 The system notify him that "You don't own the given store"
 
-  2.2 Give him an option to re-enter the store identifier.
+   2.2 Give him an option to re-enter the store identifier.
 
 3. The user is the store owner choose an action that contradict its appointee permission.
 
