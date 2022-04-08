@@ -21,8 +21,8 @@ The user got all active stores, then all available products of a given store.
 2. The system returns a list of all active stores.
 3. The user pick a store.
 4. The system find the specific store.
-5. The store return it's available products. 
-6. For each product item the system returns to the user the relevant data.  
+5. The store returns it's available products. 
+6. For each product item the system returns the relevant data to the user.  
 
 ## **Alternative flows**
 1. Picking an unregistered store 
