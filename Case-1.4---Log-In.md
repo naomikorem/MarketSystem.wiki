@@ -1,17 +1,17 @@
-## **Description:** 
+## **Description** 
 A guest can log in by providing the identifying information.
 After successful login process, the user is identified as a subscribed user.
 
-## **Actors:**
+## **Actors**
  guest user.
 
-## **Pre conditions:** 
+## **Pre conditions** 
 none.
 
-## **Parameters:**
+## **Parameters**
  email, password.  
 
-## **Post conditions:** 
+## **Post conditions** 
 1. New subscribed user with the relevant data is created.
 
 ## **Sequence of events**
