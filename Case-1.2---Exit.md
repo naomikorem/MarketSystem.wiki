@@ -1,16 +1,21 @@
 
-**Description:** A guest can leave the market. Upon his departure, he loses his shopping cart and does not
+## **Description**
+A guest can leave the market. Upon his departure, he loses his shopping cart and does not
 defined as a guest.
 
-**Actors:**   guest User.
+## **Actors**
+guest User.
 
-**Pre conditions:** none.
+## **Pre conditions** 
+none.
 
-**Parameters:** none.
+## **Parameters**
+none.
 
-**Post conditions:** The User is not defined as a guest and his shopping-cart is deleted.
+## **Post conditions**
+The User is not defined as a guest and his shopping-cart is deleted.
 
-**Sequence of events:**
+## **Sequence of events**
 1. The guest sends a request to exit.
 2. The system deleting the relevant info from the database and changing the user state to not a guest.
 
