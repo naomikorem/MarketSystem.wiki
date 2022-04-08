@@ -21,6 +21,8 @@
 [Case 1.4 - Log In](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4---Log-In)
 
 ### Use Case 2: Purchase Guest Actions
+
+
 ### Use Case 3: Subscribed user
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
