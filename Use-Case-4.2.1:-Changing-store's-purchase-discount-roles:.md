@@ -30,3 +30,11 @@ The store purchase / discount role changed accordingly to the store's owner inpu
 2. The user enters the new store purchase and discount policy and the identifier of the store that doesn't exist.
    
    2.1.An error occurs "Wrong shop id".
+
+3. The user enters the new store purchase and discount policy that contradict his appointee roles.
+   
+   3.1.The system returns a matching error message.
+
+4. The user enters the new store purchase and discount policy that contradict the system roles.
+   
+   4.1.The system returns a matching error message.
