@@ -40,4 +40,6 @@ The legal action was successfully performed in the store
 
 3. The user is the store owner choose an action that contradict its appointee permission.
 
-   3.1. An error occurs "You are not allowed to do this action, contradict the appointee policy".
+   3.1. The system present the appointee role the was contradict.
+
+   3.2 An error occurs "You are not allowed to do this action, contradict the appointee policy".
