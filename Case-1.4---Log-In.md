@@ -1,9 +1,12 @@
-## **Description:** A guest can log in by providing the identifying information.
+## **Description:** 
+A guest can log in by providing the identifying information.
 After successful login process, the user is identified as a subscribed user.
 
-## **Actors:** guest user.
+## **Actors:**
+ guest user.
 
-## **Pre conditions:** none.
+## **Pre conditions:** 
+none.
 
 ## **Parameters:** email, password.  
 
