@@ -17,11 +17,11 @@ The user gets all available products that answer the given filters.
 
 ## **Sequence of events**
 1. The user sends a request for filtering the results.
-2. for each given product asks if answers the filter.
-3. For each suitable product the system returns to the user the relevant data.  
+2. for each given product the system checks if it fits the criterias.
+3. For each suitable product the system returns the relevant data to the user. 
 
 ## **Alternative flows**
-1.  The user sends a request for filtering the results.
-2. for each given product asks if answers the filter.
-5. None of the products suits the filter. 
-6. The system inform the user that the filtered products dose not exists in the market.  
+1. The user sends a request for filtering the results.
+2. for each given product the system checks if it fits the criterias.
+3. None of the products suits the filter. 
+4. The system inform the user that no products that fit the criterias exist in the market.  
