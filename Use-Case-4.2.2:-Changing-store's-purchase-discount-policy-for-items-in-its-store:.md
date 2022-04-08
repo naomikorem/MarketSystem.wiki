@@ -23,10 +23,19 @@ The store purchase / discount policy changed for the relevant items accordingly 
 2.The store's purchase and discount policy changes accordingly to the input.
 
 ## **Alternative flows**
+
 1. The user enters the new store purchase and discount policy, items and the identifier of the store that exist and the user doesn't owns it.
 
    1.1.An error occurs "You don't own the given store".
 
 2. The user enters the new store purchase and discount policy, items and the identifier of the store that doesn't exist.
-
+   
    2.1.An error occurs "Wrong shop id".
+
+3. The user enters the new store purchase and discount policy, items that contradict his appointee roles.
+   
+   3.1.The system returns a matching error message.
+
+4. The user enters the new store purchase and discount policy, items that contradict the system roles.
+   
+   4.1.The system returns a matching error message.
