@@ -25,8 +25,14 @@ The amount of the product in the storage decreases according to the data given b
 ## **Alternative sequence of events**
 1. The logged in user sends a request to do a storage management to a wanted store he doesn't own.
 
-   1.1. An error occurs "No accesses".
+   1.1. A user sends a request to a store they don't own.
 
-2. The logged in user sends a request to do a storage management to a wanted store he own, given a product and an amount that is bigger then the existing amount in the store.
+   1.2. An error occurs "No accesses".
 
-   2.1. An error occurs "Can't be negative amount of products".
+2. The logged in user sends a request to do a storage management to a wanted store he own. given a product that doesn't exist in the store/system .
+
+   2.1. An error occurs "There is no such a store".
+
+3. The logged in user sends a request to do a storage management to a wanted store he own, given a product and an amount that is bigger then the existing amount in the store.
+
+   3.1. An error occurs "Can't be negative amount of products".
