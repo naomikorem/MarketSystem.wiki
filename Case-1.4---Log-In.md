@@ -8,7 +8,8 @@ After successful login process, the user is identified as a subscribed user.
 ## **Pre conditions:** 
 none.
 
-## **Parameters:** email, password.  
+## **Parameters:**
+ email, password.  
 
 ## **Post conditions:** 
 1. New subscribed user with the relevant data is created.
