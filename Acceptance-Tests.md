@@ -12,7 +12,9 @@
 [Acceptance Test for 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.6-:-Postponed-Notifications)
 
 ##II. Users
-**Acceptance Tests for use case 1: General Guest Actions**
+
+**Acceptance Tests for use case 1:**
+
 [Acceptance Test 1.1: Entrance](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.1-:-Entrance)
 
 [Acceptance Test 1.2: Exit](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.2-:-Exit)
@@ -21,7 +23,7 @@
 
 [Acceptance Test 1.4: Log In](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.4-:-Log-In)
 
-**Acceptance Tests for use case 2: Purchase Guest Actions**
+**Acceptance Tests for use case 2:**
 
 [Acceptance Test 2.1 - Receive information](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.1:-Receive-information)
 
