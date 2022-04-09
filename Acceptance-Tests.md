@@ -1,3 +1,4 @@
+## I. System
 **Acceptance Tests for use case 1: System**
 
 [Acceptance Test for 1.1 - initialize the system](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.1-:-Initialize-the-system)
@@ -10,7 +11,17 @@
 
 [Acceptance Test for 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.6-:-Postponed-Notifications)
 
-**Acceptance Tests for use case 3:**
+##II. Users
+**Acceptance Tests for use case 1: General Guest Actions**
+[Acceptance Test 1.1: Entrance](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.1-:-Entrance)
+
+[Acceptance Test 1.2: Exit](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.2-:-Exit)
+
+[Acceptance Test 1.3: Register](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.3-:-Register)
+
+[Acceptance Test 1.4: Log In](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.4-:-Log-In)
+
+**Acceptance Tests for use case 2: Purchase Guest Actions**
 
 [Acceptance Test 2.1 - Receive information](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.1:-Receive-information)
 
