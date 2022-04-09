@@ -11,7 +11,7 @@
 
 [Acceptance Test for 1.6 - Postponed Notifications](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.6-:-Postponed-Notifications)
 
-##II. Users
+## II. Users
 
 **Acceptance Tests for use case 1:**
 
