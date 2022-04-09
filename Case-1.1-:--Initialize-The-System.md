@@ -25,7 +25,7 @@ None.
 ## **Sequence of events**
 
 1. System connects to the external services (payment and supply services).
-2. Registration of Admin user (will elaborate in another user case) // TODO
+2. Registration of Admin user
 3. The system returns a success message
 
 ## **Alternative flows**
