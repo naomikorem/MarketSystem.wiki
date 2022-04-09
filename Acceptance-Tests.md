@@ -12,6 +12,18 @@
 
 **Acceptance Tests for use case 3:**
 
+[Acceptance Tests for  2.2.1 - Search for products](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.2.1:-Search-for-products)
+
+[Acceptance Test 2.2.2 - filter the results](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.2.2:-filter-the-results)
+
+[Acceptance Test 2.3 - Save products in the user's shopping basket](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.3:-Save-products-in-the-user's-shopping-basket)
+
+[Acceptance Test 2.4.1 - View the contents of the shopping cart](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.4.1:--View-the-contents-of-the-shopping-cart)
+
+[Acceptance Test 2.4.2 - Making changes to the shopping cart contents](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.4.2:--Making-changes-to-the-shopping-cart-contents)
+
+**Acceptance Tests for use case 3:**
+
 [Acceptance Test for Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.1:-logout-for-subscribed-user)
 
 [Acceptance Test for Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.2:-Opening-a-store)
