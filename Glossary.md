@@ -14,6 +14,8 @@
 
 **Store Manager** – A Subscribed user that was appoint to the role in a store by a Store Founder or Store Owner.
 
- 
+**Payment Service** - An external service that gets transaction details, and approve / decline the payment
 
- 
+**Supply Service** - An external service that gets package and user details, and approve / decline to supply the package.
+
+**External Service** - Supply Service or Payment Service
