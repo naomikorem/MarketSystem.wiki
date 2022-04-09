@@ -1,4 +1,4 @@
-**Admin User / System manager** - The Manager of the Market system. May be more than one system manager.
+**Admin User / System Manager** - The Manager of the Market system. May be more than one system manager.
 
 **Active store** - A shop that hasn't been closed. 
 
