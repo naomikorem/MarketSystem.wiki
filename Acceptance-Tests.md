@@ -12,6 +12,8 @@
 
 **Acceptance Tests for use case 3:**
 
+[Acceptance Test 2.1 - Receive information](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.1:-Receive-information)
+
 [Acceptance Tests for  2.2.1 - Search for products](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.2.1:-Search-for-products)
 
 [Acceptance Test 2.2.2 - filter the results](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.2.2:-filter-the-results)
