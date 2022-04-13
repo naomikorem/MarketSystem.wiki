@@ -3,7 +3,7 @@
 first entrance.
 
 ## **Actors** 
- User .
+Guest User.
 
 ## **Pre conditions**
  none.
