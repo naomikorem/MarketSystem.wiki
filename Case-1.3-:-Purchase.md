@@ -33,11 +33,9 @@ The user (with his shopping cart, address, payment details)
  
    3.1. The system checks that the basket follows the purchase rules of the store's purchase policy.
 
-   3.2. The system checks if all the products in the basket are available at that moment.
+   3.2. The user chooses the purchase type according to the available purchase types in the store's purchase policy.
 
-   3.3. The user chooses the purchase type according to the available purchase types in the store's purchase policy.
-
-   3.4. The system computes the price of the basket contents according to the store's discount policy and types
+   3.3. The system computes the price of the basket contents according to the store's discount policy and types
 4. The system computes the total price of the user's shopping cart
 5. The user chooses the payment service and inserts payment details
 6. The system charges the user using the external payment service he chose
@@ -56,10 +54,6 @@ The user (with his shopping cart, address, payment details)
 
    2.1 send an appropriate error message.
 
-3. Some products in the basket are not available at that moment.
+3. Some error occurred during charging through external payment service. 
 
    3.1 send an appropriate error message.
-
-4. Some error occurred during charging through external payment service. 
-
-   4.1 send an appropriate error message.
