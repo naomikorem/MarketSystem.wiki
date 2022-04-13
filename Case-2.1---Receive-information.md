@@ -26,7 +26,11 @@ The user got all active stores, then all available products of a given store.
 
 ## **Alternative flows**
 1. Picking an unregistered store 
-1.1. The user sends a request to get the stores.
-1.2. The system returns a list of all active stores.
-1.3. The user pick an unregistered store.
-1.4. The system returns a matching error message to the user.
+
+   1.1. The user sends a request to get the stores.
+
+   1.2. The system returns a list of all active stores.
+
+   1.3. The user pick an unregistered store.
+
+   1.4. The system returns a matching error message to the user.
