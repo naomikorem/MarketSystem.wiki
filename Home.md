@@ -4,7 +4,7 @@
 
 **Constraints And Relations**
 
-[Market System Constraints And Relations](https://github.com/naomikorem/MarketSystem/wiki/Constraints-And-Relations)
+[Market System Constraints And Relations](github.com/naomikorem/MarketSystem/wiki/Constraints-And-Relations)
 
 **Version 0 :**
 * [Use Cases](https://github.com/naomikorem/MarketSystem/wiki/Use-Cases)
