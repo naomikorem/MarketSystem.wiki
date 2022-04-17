@@ -8,7 +8,7 @@
 
 **5. An open store must have at least one store owner** - Each store will hold a variable that indicates its state (open / closed), if a store is open and there is only a single manager, the system will not allow the manager to be removed.
 
-6. Integrity Constraints: 
+**6. Integrity Constraints: **
 
    - The system must charge the amount of the agreed price of the user's shopping cart.
 
