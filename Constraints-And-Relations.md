@@ -15,3 +15,7 @@
    - The purchase process ends successfully only if the user payed the money and the items are available to be delivered.
 
    - The seller can receive the money only after a successful purchase process.
+
+**7. Consistency** - The market system holds and follows all the constraints when it's operating. Also, when the system is initialized and after each operation, the consistency of the system is saved.
+
+**8. Privacy** - The private identification information of each client is saved and secured. No one can copy or guess their details.
