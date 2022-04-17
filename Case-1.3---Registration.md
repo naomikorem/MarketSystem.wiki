@@ -7,8 +7,7 @@ subscribed user status, he must log in in an identifiable manner.
 guest user.
 
 ## **Pre conditions**
-1. The user is not logged in yet.
-2. The user is from a guest user
+1. There is no user with the requested username.
 
 ## **Parameters** 
 email, name, password.  
@@ -22,6 +21,8 @@ email, name, password.
 3. The new subscribed user is added.
 
 ## **Alternative flows**
-1. The user is already logged in
+1. The requested username is already taken. There is a user with that username.
 
-   1.1. Send appropriate error message.
+   1.1. Send appropriate error message
+
+   1.2. Let the user retry and enter different username.
