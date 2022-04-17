@@ -7,7 +7,8 @@ subscribed user status, he must log in in an identifiable manner.
 guest user.
 
 ## **Pre conditions**
-none.
+1. The user is not logged in yet.
+2. The user is from a guest user
 
 ## **Parameters** 
 email, name, password.  
@@ -19,3 +20,8 @@ email, name, password.
 1. The user enters the required information .
 2. Create a new subscribed user.
 3. The new subscribed user is added.
+
+## **Alternative flows**
+1. The user is already logged in
+
+   1.1. Send appropriate error message.
