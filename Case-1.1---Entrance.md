@@ -20,3 +20,6 @@ none.
 3. the new GuestUser assigned a new empty cart. 
 4. current user assigned to the new GuestUser.
 
+## **Alternative flows**
+None. Everyone can enter the market system.
+
