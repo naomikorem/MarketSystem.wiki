@@ -6,4 +6,4 @@
 
 **4. There must be at least one administrator user in the system** - The admin controller will hold the information of the system administrators and will make sure there is at least one system administrator at any given time.
 
-**5. An open must have at least one store owner** - Each store will hold a variable that indicates its state (open / closed), if a store is open and there is only a single manager, the system will not allow the manager to be removed.
+**5. An open store must have at least one store owner** - Each store will hold a variable that indicates its state (open / closed), if a store is open and there is only a single manager, the system will not allow the manager to be removed.
