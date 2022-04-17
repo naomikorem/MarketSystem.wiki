@@ -6,7 +6,8 @@ After successful login process, the user is identified as a subscribed user.
  guest user.
 
 ## **Pre conditions** 
-none.
+1. The user is not logged in yet.
+2. The user is from a guest user
 
 ## **Parameters**
  email, password.  
