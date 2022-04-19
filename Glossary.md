@@ -1,21 +1,31 @@
-**Admin User / System Manager** - The Manager of the Market system. May be more than one system manager.
+**Admin User / System Manager (מנהל-מערכת)** - The Manager of the Market system. May be more than one system manager.
 
-**Active store** - A shop that hasn't been closed. 
+**Active store (חנות פעילה)** - A shop that hasn't been closed. 
 
-**User** - Someone that interact with the system.
+**Discount Policy (מדיניות הנחה)** - System or store rules on discounts.
 
-**Guest user / Visitor** – A user of the system which is not logged in to the system.
+**User (משתמש)** - Someone that interact with the system.
 
-**Subscribed user / Registered user** - A user that is registered to the system.
+**Guest user / Visitor (משתמש-אורח)** – A user of the system which is not logged in to the system.
 
-**Store founder / First store owner** - The first one to own the store.
+**Inactive store (חנות סגורה)** - A shop that has been closed.
 
-**Store owner** - Includes the first store owner, all the subscribed user the own a store.
+**Shopping basket(סל קניות)** - contains all the products that the customer is interested in purchasing from a specific store.
 
-**Store Manager** – A Subscribed user that was appoint to the role in a store by a Store Founder or Store Owner.
+**Shopping Cart (עגלת קניות)** - contains all the products that the customer is interested in purchasing.
 
-**Payment Service** - An external service that gets transaction details, and approve / decline the payment
+**Subscribed user / Registered user (משתמש-מנוי)** - A user that is registered to the system.
 
-**Supply Service** - An external service that gets package and user details, and approve / decline to supply the package.
+**Store founder / First store owner (מייסד חנות)** - The first one to own the store.
 
-**External Service** - Supply Service or Payment Service
+**Store owner (בעל-חנות)** - Includes the first store owner, all the subscribed user the own a store.
+
+**Store Manager (מנהל-חנות)** – A Subscribed user that was appoint to the role in a store by a Store Founder or Store Owner.
+
+**Payment Service (סוגי רכישה)** - An external service that gets transaction details, and approve / decline the payment.
+
+**Purchase Policy (מדיניות רכישה)** - System or store rules on purchases.
+
+**Supply Service (שרותי הספקה)** - An external service that gets package and user details, and approve / decline to supply the package.
+
+**External Service (שרותים חיצוניים)** - Supply Service or Payment Service
