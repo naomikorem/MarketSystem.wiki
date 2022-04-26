@@ -8,5 +8,5 @@
 * [Correctness constraints #8:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%238)
 * [Correctness constraints #9:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%239)
 * [Correctness constraints #10:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%2310)
-* [Correctness constraints #10:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%2311)
+* [Correctness constraints #11:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%2311)
 
