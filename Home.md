@@ -10,7 +10,7 @@
 **Version 0 :**
 * [Use Cases](https://github.com/naomikorem/MarketSystem/wiki/Use-Cases)
 * [Acceptance Tests](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests)
-* [White Diagram](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram--version-0)
+* [White Diagram](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram---version-0)
 * [Architecture Model](https://github.com/naomikorem/MarketSystem/wiki/Architecture-Model)
 
 **Version 1 :**
