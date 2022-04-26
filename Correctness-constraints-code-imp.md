@@ -1,3 +1,12 @@
 * [Correctness constraints #1:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%231)
 * [Correctness constraints #2:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%232)
+* [Correctness constraints #3:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%233)
+* [Correctness constraints #4:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%234)
+* [Correctness constraints #5:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%235)
+* [Correctness constraints #6:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%236)
+* [Correctness constraints #7:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%237)
+* [Correctness constraints #8:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%238)
+* [Correctness constraints #9:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%239)
+* [Correctness constraints #10:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%2310)
+* [Correctness constraints #10:](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%2311)
 
