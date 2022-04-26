@@ -1,6 +1,6 @@
 # Correctness constraints:
 1. The subscriber has a single name that identifies him in the system.
-> [code for correctness constraint #1](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-#1)
+> [code for correctness constraint #1](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%231)
 
 2. The system has at least one administrator. Administrator must be a subscriber (passed registration process).
 > [code for correctness constraint #2](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%232)
