@@ -3,7 +3,7 @@
 > [code for correctness constraint #1](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-#1)
 
 2. The system has at least one administrator. Administrator must be a subscriber (passed registration process).
-> [code for correctness constraint #2](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-#2)
+> [code for correctness constraint #2](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%232)
 
 3. A store owner or store manager must be a subscriber.
 
