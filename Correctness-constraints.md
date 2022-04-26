@@ -17,6 +17,7 @@
 6. The store must be defined:
 >  1. Types of purchase (purchase) and discount. There may be defaults for how to buy and for the type of discount.
 >  2. Purchase policy and discount policy. There may be defaults on purchase or discount calculation rules, such as "no purchase or discount restrictions".
+
 > [code for correctness constraint #6](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%236)
 
 7. The buyer has a single shopping cart, which consists of a collection of all his shopping baskets. The buyer has at most a single shopping cart for any store.
@@ -32,9 +33,11 @@
    > 1. Money can be charged from buyers only for completed transactions they have made; Only the amounts declared can be charged.
    > 2. The buying process ends successfully only if the required amount has been paid and only if the delivery has been approved.
    > 3. Seller can receive payment only as a result of a successful buying process.
+
 > [code for correctness constraint #10](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%2310)
 
 11. Connections to external services:
    > 1. At least one connection to the fundraising service is required.
    > 2. At least one connection to a delivery service is required.
+
 > [code for correctness constraint #11](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-%2311)
