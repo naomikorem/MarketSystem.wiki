@@ -1,0 +1,29 @@
+# Correctness constraints:
+1. The subscriber has a single name that identifies him in the system.
+
+2. The system has at least one administrator. Administrator must be a subscriber (passed registration process).
+
+3. A store owner or store manager must be a subscriber.
+
+4. Market operations are performed only by users visiting the market.
+
+5. For an active store (which is not closed) there must be at least one store owner.
+
+6. The store must be defined:
+* Types of purchase (purchase) and discount. There may be defaults for how to buy and for the type of discount.
+* Purchase policy and discount policy. There may be defaults on purchase or discount calculation rules, such as "no purchase or discount restrictions".
+
+7. The buyer has a single shopping cart, which consists of a collection of all his shopping baskets. The buyer has at most a single shopping cart for any store.
+
+8. The buyer's shopping cart (guest or subscriber) is his sole property and cannot be modified by any other user.
+
+9. Inventory of product in store is not negative. The number of items of a product that can be bought in a store does not exceed the quantity in stock.
+
+10. Integrity rules:
+   1. Money can be charged from buyers only for completed transactions they have made; Only the amounts declared can be charged.
+   2. The buying process ends successfully only if the required amount has been paid and only if the delivery has been approved.
+   3. Seller can receive payment only as a result of a successful buying process.
+
+11. Connections to external services:
+   1. At least one connection to the fundraising service is required.
+   2. At least one connection to a delivery service is required.
