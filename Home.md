@@ -10,10 +10,10 @@
 **Version 0 :**
 * [Use Cases](https://github.com/naomikorem/MarketSystem/wiki/Use-Cases)
 * [Acceptance Tests](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests)
-* [White Diagram](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram)
+* [White Diagram](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram--version-0)
 * [Architecture Model](https://github.com/naomikorem/MarketSystem/wiki/Architecture-Model)
 
 **Version 1 :**
 * [Correctness constraints code imp](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-code-imp)
 * [Acceptance Tests Imp](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests-imp)
-* [White Diagram after fix and changes]()
+* [White Diagram after fix and changes](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram---version-1)
