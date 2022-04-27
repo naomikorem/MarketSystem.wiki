@@ -1,6 +1,7 @@
 * [EditExternalPurchaseServicesTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalPurchaseServicesTest.java)
 * [EditExternalSupplyServiceTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalSupplyServiceTest.java)
 * [InitializeSystemTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/InitializeSystemTest.java)
+* [GetInStorePurchaseHistoryInformationTest]()
 * [LoginTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LoginTest.java)
 * [LogoutTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LogoutTest.java)
 * [openStoreTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/OpenStoreTest.java)
