@@ -5,7 +5,6 @@
 * [StoreInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreInformationTest.java)
 * [SystemEnterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SystemEnterTest.java)
 * [SavingProductsTest]
-* [openStoreTest]
+* [openStoreTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/OpenStoreTest.java)
 * [ReceiveInformationAboutPersonalPurchaseHistoryTest]
 * [ReceivingInformationAndChangingIdentifyingInformationTest]
-* [ClosingAStorePermanentlyTest]
