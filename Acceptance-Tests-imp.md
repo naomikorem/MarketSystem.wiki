@@ -1,3 +1,4 @@
+* [AppointManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/AppointManagerTest.java)
 * [EditExternalPurchaseServicesTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalPurchaseServicesTest.java)
 * [EditExternalSupplyServiceTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalSupplyServiceTest.java)
 * [InitializeSystemTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/InitializeSystemTest.java)
