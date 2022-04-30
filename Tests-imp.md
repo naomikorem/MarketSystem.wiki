@@ -1,7 +1,8 @@
 * [AppointManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/AppointManagerTest.java)
+* [ActionByPermissionsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ActionByPermissionsTest.java)
+* [ChangePermissionTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ChangePremissionsTest.java)
 * [EditExternalPurchaseServicesTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalPurchaseServicesTest.java)
 * [EditExternalSupplyServiceTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalSupplyServiceTest.java)
-* [ItemTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ItemUnit.java)
 * [InitializeSystemTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/InitializeSystemTest.java)
 * [GetInStorePurchaseHistoryInformationTest]
 * [LoginTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LoginTest.java)
@@ -12,10 +13,9 @@
 * [RegisterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/RegisterTest.java)
 * [ReceiveInformationAboutPersonalPurchaseHistoryTest]
 * [ReceivingInformationAndChangingIdentifyingInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
-* [StoreTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/StoreTest.java)
-* [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ShoppingCartUnit.java)
+* [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
 * [StoreInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreInformationTest.java)
 * [SystemEnterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SystemEnterTest.java)
 * [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
-* [StoreManagment]
-* [UserTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/UserTest.java)
+* [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
+* [UserTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/UserTest.java)
