@@ -14,7 +14,6 @@
 * [Architecture Model](https://github.com/naomikorem/MarketSystem/wiki/Architecture-Model)
 
 **Version 1 :**
-* [Correctness constraints code imp](https://github.com/naomikorem/MarketSystem/wiki/Correctness-constraints-code-imp)
 * [Acceptance Tests Imp](https://github.com/naomikorem/MarketSystem/wiki/Tests-imp)
 * [Parallel tests](https://github.com/naomikorem/MarketSystem/wiki/Parallel-Tests)
 * [White Diagram after fix and changes](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram---version-1)
