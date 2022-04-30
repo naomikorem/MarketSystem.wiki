@@ -4,14 +4,14 @@
 * [EditExternalPurchaseServicesTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalPurchaseServicesTest.java)
 * [EditExternalSupplyServiceTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalSupplyServiceTest.java)
 * [InitializeSystemTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/InitializeSystemTest.java)
-* [GetInStorePurchaseHistoryInformationTest]
+* [GetInStorePurchaseHistoryInformationTest](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L144-L192)
 * [LoginTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LoginTest.java)
 * [LogoutTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LogoutTest.java)
 * [ManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java)
 * [OwnerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/OwnerTest.java)
 * [OpenStoreTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/OpenStoreTest.java)
 * [RegisterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/RegisterTest.java)
-* [ReceiveInformationAboutPersonalPurchaseHistoryTest]
+* [ReceiveInformationAboutPersonalPurchaseHistoryTest](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L106-L117)
 * [ReceivingInformationAndChangingIdentifyingInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
 * [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
 * [StoreInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreInformationTest.java)
