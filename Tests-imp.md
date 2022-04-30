@@ -19,3 +19,4 @@
 * [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
 * [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
 * [UserTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/UserTest.java)
+* [NotifyStoreOwnersAfterUserPurchase](https://github.com/naomikorem/MarketSystem/blob/99cebae8275af25e4cf7f6bc7d9bf8c6891a0bec/src/main/java/acceptenceTests/NotificationsTests.java#L77-L114)
