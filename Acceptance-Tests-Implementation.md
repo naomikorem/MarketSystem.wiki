@@ -51,6 +51,8 @@
   - link to acceptance test text : [4.13](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.13:-Getting-information-about-purchases-history-in-the-store)
 
 ## Users 5: Subscribed user as store manager
+* [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
+  - link to acceptance test text : [5](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-5:-store-management-actions)
 
 ## Users 6: Subscribed user as system manager (admin)
 * [GetInStorePurchaseHistoryInformationTest](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L144-L192)
