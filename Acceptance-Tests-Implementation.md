@@ -46,7 +46,7 @@
 * [ActionByPermissionsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ActionByPermissionsTest.java)
   - link to acceptance test text : [2.4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)+[2.4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
 * [Getting information about managers in the store](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java) 
- - link to acceptance test text : [4.11](https://github.com/naomikorem/MarketSystem/blob/f38e04443e98607ab6d0124032fb0a45bd9f4e9d/src/main/java/UnitTests/ManagerTest.java#L43-L55)
+  - link to acceptance test text : [4.11](https://github.com/naomikorem/MarketSystem/blob/f38e04443e98607ab6d0124032fb0a45bd9f4e9d/src/main/java/UnitTests/ManagerTest.java#L43-L55)
 * [StoreInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreInformationTest.java)
   - link to acceptance test text : [4.13](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.13:-Getting-information-about-purchases-history-in-the-store)
 
