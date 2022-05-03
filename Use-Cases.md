@@ -40,7 +40,7 @@
 [Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:-Opening-a-store)
 
 
-### Use Case 4: Subscribed user 
+### Use Case 4: Purchase Subscribed user Actions  
 
 [Case 4.1 - Storage management](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
 
