@@ -31,6 +31,8 @@
   - link to acceptance test text : [2.3.7]() - to add in text
 
 ## Users 4: Subscribed user as store owner
+* [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
+  - link to acceptance test text : [4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
 * [AppointManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/AppointManagerTest.java)
   - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)
 * [ChangePermissionTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ChangePremissionsTest.java)
@@ -56,6 +58,5 @@
   - link to acceptance test text : []()
 
 
-* [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
-  - link to acceptance test text : []()
+
 
