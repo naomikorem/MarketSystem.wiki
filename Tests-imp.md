@@ -60,7 +60,7 @@
 * [ReceivingInformationAndChangingIdentifyingInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
   - link to acceptance test text : [3.8]()
 * [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
-  - link to acceptance test text : [2.5]()
+  - link to acceptance test text : [2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.1---View-the-contents-of-the-shopping-cart)+[2.4.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
 
 
 
