@@ -9,13 +9,18 @@
   - link to acceptance test text : [1.5](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests-1.5.1-:-Store-owner-receives-notification-when-buying-an-item)
 
 ## Users 1: General Guest Actions
+* [SystemEnterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SystemEnterTest.java)
+  - link to acceptance test text : [2.1.1](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1---Entrance)
 * [RegisterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/RegisterTest.java)
   - link to acceptance test text : [2.1.3](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.3-:-Register)
 * [LoginTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LoginTest.java)
   - link to acceptance test text : [2.1.4](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.4-:-Log-In)
 
 ## Users 2: Purchase Guest Actions
-
+* [UserTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/UserTest.java)
+  - link to acceptance test text : [2.2.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.1---Search-for-products)+[2.2.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.2---filter-the-results)
+* [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
+  - link to acceptance test text : [2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
 
 ## Users 3: Purchase Subscribed User Actions
 * [LogoutTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LogoutTest.java)
@@ -30,17 +35,13 @@
   - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)
 * [ChangePermissionTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ChangePremissionsTest.java)
   - link to acceptance test text : [4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
-
+* [ActionByPermissionsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ActionByPermissionsTest.java)
+  - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)+[4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
 ## Users 5: Subscribed user as store manager
 
 ## Users 6: Subscribed user as system manager (admin)
-
-
-* [ActionByPermissionsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ActionByPermissionsTest.java)
-  - link to acceptance test text : []()
-
 * [GetInStorePurchaseHistoryInformationTest](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L144-L192)
-  - link to acceptance test text : []()
+  - link to acceptance test text : [6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4-:-Purchase-history) //makesure
 
 
 * [ManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java)
@@ -48,16 +49,13 @@
 * [OwnerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/OwnerTest.java)
   - link to acceptance test text : []()
 * [ReceivingInformationAndChangingIdentifyingInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
-  - link to acceptance test text : []()
+  - link to acceptance test text : [3.8]()
 * [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
-  - link to acceptance test text : []()
+  - link to acceptance test text : [2.5]()
 * [StoreInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreInformationTest.java)
   - link to acceptance test text : []()
-* [SystemEnterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SystemEnterTest.java)
-  - link to acceptance test text : []()
-* [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
-  - link to acceptance test text : []()
+
+
 * [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
   - link to acceptance test text : []()
-* [UserTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/UserTest.java)
-  - link to acceptance test text : []()
+
