@@ -32,17 +32,19 @@
 
 ## Users 4: Subscribed user as store owner
 * [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
-  - link to acceptance test text : [4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
+  - link to acceptance test text : [2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
+* [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
+  - link to acceptance test text : [2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.1---View-the-contents-of-the-shopping-cart)+[2.4.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
 * [OwnerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/OwnerTest.java)
-  - link to acceptance test text : [4.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:-Assigning-a-new-store-owner)
+  - link to acceptance test text : [2.4.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:-Assigning-a-new-store-owner)
 * [AppointManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/AppointManagerTest.java)
-  - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)
+  - link to acceptance test text : [2.4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)
 * [ManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java)
-  - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.6:-Add-a-new-manager)
+  - link to acceptance test text : [2.4.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.6:-Add-a-new-manager)
 * [ChangePermissionTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ChangePremissionsTest.java)
-  - link to acceptance test text : [4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
+  - link to acceptance test text : [2.4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
 * [ActionByPermissionsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ActionByPermissionsTest.java)
-  - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)+[4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
+  - link to acceptance test text : [2.4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)+[2.4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
 * [Getting information about managers in the store](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java) 
  - link to acceptance test text : [4.11](https://github.com/naomikorem/MarketSystem/blob/f38e04443e98607ab6d0124032fb0a45bd9f4e9d/src/main/java/UnitTests/ManagerTest.java#L43-L55)
 * [StoreInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreInformationTest.java)
@@ -59,8 +61,7 @@
 
 * [ReceivingInformationAndChangingIdentifyingInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
   - link to acceptance test text : [3.8]()
-* [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
-  - link to acceptance test text : [2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.1---View-the-contents-of-the-shopping-cart)+[2.4.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
+
 
 
 
