@@ -33,8 +33,12 @@
 ## Users 4: Subscribed user as store owner
 * [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
   - link to acceptance test text : [4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
+* [OwnerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/OwnerTest.java)
+  - link to acceptance test text : [4.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:-Assigning-a-new-store-owner)
 * [AppointManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/AppointManagerTest.java)
   - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)
+* [ManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java)
+  - link to acceptance test text : [4.6](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.6:-Add-a-new-manager)
 * [ChangePermissionTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ChangePremissionsTest.java)
   - link to acceptance test text : [4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
 * [ActionByPermissionsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ActionByPermissionsTest.java)
@@ -46,10 +50,8 @@
   - link to acceptance test text : [6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4-:-Purchase-history) //makesure
 
 
-* [ManagerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java)
-  - link to acceptance test text : []()
-* [OwnerTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/OwnerTest.java)
-  - link to acceptance test text : []()
+
+
 * [ReceivingInformationAndChangingIdentifyingInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
   - link to acceptance test text : [3.8]()
 * [ShoopingCartTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
