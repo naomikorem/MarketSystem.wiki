@@ -19,3 +19,7 @@
 * [Parallel tests](https://github.com/naomikorem/MarketSystem/wiki/Parallel-Tests)
 * [White Diagram after fix and changes](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram---version-1)
 * [Statechart diagrams](https://github.com/naomikorem/MarketSystem/wiki/Statechart-diagrams)
+
+**Version 2 :**
+* [White Diagram after update]()
+* [Architecture Diagram after update]()
