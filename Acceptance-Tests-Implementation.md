@@ -5,6 +5,8 @@
   - link to acceptance test text : [1.2](https://github.com/naomikorem/MarketSystem/wiki/Test-for-1.2-:-Edit-external-service)
 * [EditExternalSupplyServiceTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ExternalServicesTests/EditExternalSupplyServiceTest.java)
   - link to acceptance test text : [1.2](https://github.com/naomikorem/MarketSystem/wiki/Test-for-1.2-:-Edit-external-service)
+* [Purchase Process with Supply](https://github.com/naomikorem/MarketSystem/blob/fix_bugs_version_1/src/main/java/acceptenceTests/PurchaseBadCasesTests.java)
+  - link to acceptance test text : [1.3, 1.4](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.3-:-Purchase)
 * [NotifyStoreOwnersAfterUserPurchase](https://github.com/naomikorem/MarketSystem/blob/99cebae8275af25e4cf7f6bc7d9bf8c6891a0bec/src/main/java/acceptenceTests/NotificationsTests.java#L77-L114)
   - link to acceptance test text : [1.5](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests-1.5.1-:-Store-owner-receives-notification-when-buying-an-item)
 
