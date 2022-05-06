@@ -19,8 +19,6 @@
   - link to acceptance test text : [2.1.4](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.4-:-Log-In)
 
 ## Users 2: Purchase Guest Actions
-* [UserTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/UserTest.java)
-  - link to acceptance test text : [2.2.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.1---Search-for-products)+[2.2.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.2---filter-the-results)
 * [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
   - link to acceptance test text : [2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
 
