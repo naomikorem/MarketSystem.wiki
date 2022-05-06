@@ -21,5 +21,5 @@
 * [Statechart diagrams](https://github.com/naomikorem/MarketSystem/wiki/Statechart-diagrams)
 
 **Version 2 :**
-* [White Diagram after update]()
-* [Architecture Diagram after update]()
+* [White Diagram after update](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram-version-2)
+* [Architecture Diagram after update](https://github.com/naomikorem/MarketSystem/wiki/Architecture-Model-Version-2)
