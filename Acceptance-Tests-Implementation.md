@@ -19,8 +19,11 @@
   - link to acceptance test text : [2.1.4](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.4-:-Log-In)
 
 ## Users 2: Purchase Guest Actions
+* [Receive information about store](https://github.com/naomikorem/MarketSystem/blob/9b3acd068fe79a48dbc50af1ec82c59973707fa2/src/main/java/acceptenceTests/ReceiveInformationTest.java#L36-L47)
+  - link to acceptance test text :[2.2.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.1:-Receive-information)
+
 * [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
-  - link to acceptance test text : [2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
+  - link to acceptance test text : [2.2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
 
 ## Users 3: Purchase Subscribed User Actions
 * [LogoutTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LogoutTest.java)
