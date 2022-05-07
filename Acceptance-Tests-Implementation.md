@@ -21,10 +21,10 @@
 ## Users 2: Purchase Guest Actions
 * [Receive information about store](https://github.com/naomikorem/MarketSystem/blob/9b3acd068fe79a48dbc50af1ec82c59973707fa2/src/main/java/acceptenceTests/ReceiveInformationTest.java#L36-L47)
   - link to acceptance test text :[2.2.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.1:-Receive-information)
-* [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
-  - link to acceptance test text : [2.2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
 * [Store - search product](https://github.com/naomikorem/MarketSystem/blob/fix_bugs_version_1/src/main/java/acceptenceTests/StoreSearchProducts.java)
   - link to acceptance test text :[2.2.2.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.1---Search-for-products)+ [2.2.2.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.2---filter-the-results)
+* [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
+  - link to acceptance test text : [2.2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
 * [Update and watch shopping cart](https://github.com/naomikorem/MarketSystem/blob/fix_bugs_version_1/src/main/java/acceptenceTests/ShoppingCartTest.java)
   - link to acceptance test text : [2.2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.4.1:--View-the-contents-of-the-shopping-cart)
 * [Making changes to the shopping cart contents](https://github.com/naomikorem/MarketSystem/blob/fix_bugs_version_1/src/main/java/acceptenceTests/ChangesInShoppingCartTest.java)
