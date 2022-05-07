@@ -23,6 +23,8 @@
   - link to acceptance test text :[2.2.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.1:-Receive-information)
 * [SavingProductsTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SavingProductTest.java)
   - link to acceptance test text : [2.2.3](https://github.com/naomikorem/MarketSystem/wiki/Case-2.3---Save-products-in-the-user's-shopping-basket)
+* [Store - search product]()
+ - link to acceptance test text :[2.2.2.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.1---Search-for-products)+ [2.2.2.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.2.2---filter-the-results)
 * [Update and watch shopping cart](https://github.com/naomikorem/MarketSystem/blob/fix_bugs_version_1/src/main/java/acceptenceTests/ShoppingCartTest.java)
   - link to acceptance test text : [2.2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.4.1:--View-the-contents-of-the-shopping-cart)
 
