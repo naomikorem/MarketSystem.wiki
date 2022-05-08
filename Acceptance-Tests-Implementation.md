@@ -9,6 +9,8 @@
   - link to acceptance test text : [1.3, 1.4](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.3-:-Purchase)
 * [NotifyStoreOwnersAfterUserPurchase](https://github.com/naomikorem/MarketSystem/blob/99cebae8275af25e4cf7f6bc7d9bf8c6891a0bec/src/main/java/acceptenceTests/NotificationsTests.java#L77-L114)
   - link to acceptance test text : [1.5](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests-1.5.1-:-Store-owner-receives-notification-when-buying-an-item)
+* [NotifyStoreOwnersAfterGuestPurchase](https://github.com/naomikorem/MarketSystem/blob/1ab643c7aec2b011d0733804ad1b5780d2ba02ea/src/main/java/acceptenceTests/NotificationsTests.java#L125-L149)
+  - link to acceptance test text : [1.5](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests-1.5.1-:-Store-owner-receives-notification-when-buying-an-item)
 
 ## Users 1: General Guest Actions
 * [SystemEnterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SystemEnterTest.java)
@@ -29,7 +31,7 @@
   - link to acceptance test text : [2.2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.4.1:--View-the-contents-of-the-shopping-cart)
 * [Making changes to the shopping cart contents](https://github.com/naomikorem/MarketSystem/blob/fix_bugs_version_1/src/main/java/acceptenceTests/ChangesInShoppingCartTest.java)
   - link to acceptance test text :[2.2.4.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
-* [Purches guest shopping cart]()
+* [Purchase guest shopping cart](https://github.com/naomikorem/MarketSystem/blob/1ab643c7aec2b011d0733804ad1b5780d2ba02ea/src/main/java/acceptenceTests/PurchaseHistoryTests.java#L228-L259)
   - link to acceptance test text :[2.2.5](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.5:--Purches-shopping-cart)
 
 ## Users 3: Purchase Subscribed User Actions
