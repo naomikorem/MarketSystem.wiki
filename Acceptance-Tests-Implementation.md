@@ -29,6 +29,8 @@
   - link to acceptance test text : [2.2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.4.1:--View-the-contents-of-the-shopping-cart)
 * [Making changes to the shopping cart contents](https://github.com/naomikorem/MarketSystem/blob/fix_bugs_version_1/src/main/java/acceptenceTests/ChangesInShoppingCartTest.java)
   - link to acceptance test text :[2.2.4.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
+* [Purches guest shopping cart]()
+  - link to acceptance test text :[2.2.5](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.5:--Purches-shopping-cart)
 
 ## Users 3: Purchase Subscribed User Actions
 * [LogoutTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LogoutTest.java)
