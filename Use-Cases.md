@@ -33,6 +33,8 @@
 
 [Case 2.4.2 - Making changes to the shopping cart contents](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
 
+[Case 2.5 - Purches shopping cart](https://github.com/naomikorem/MarketSystem/wiki/Case-2.5---purches-shopping-cart-contents)
+
 ### Use Case 3: Subscribed user
 
 [Case 3.1 - Logout for subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.1:-logout-for-subscribed-user)
