@@ -37,7 +37,7 @@
 
 [Acceptance Test 2.4.2 - Making changes to the shopping cart contents](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.4.2:--Making-changes-to-the-shopping-cart-contents)
 
-[Acceptance Test 2.5 - Purches shopping cart](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.5:--Purches-shopping-cart)
+[Acceptance Test 2.5 - Purches shopping cart](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.5:--Purchase-shopping-cart)
 
 **Acceptance Tests for use case 3:**
 
