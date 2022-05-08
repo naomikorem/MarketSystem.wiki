@@ -4,7 +4,7 @@ The user wants to make changes to the shopping cart contents. He can add or remo
 
 ## **Actors** 
 
-guest user.
+guest user/subscribed user.
 
 ## **Pre conditions**
 The product that the user want to change is in the his cart.
