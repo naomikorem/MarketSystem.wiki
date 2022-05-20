@@ -72,3 +72,5 @@
 
 [Acceptance Test for Case 6.4 - Purchase history](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-6.4-:-Purchase-history)
 
+[Acceptance Test for Case 6.6 - Admin getting info about subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.6:--Admin-getting-info)
+
