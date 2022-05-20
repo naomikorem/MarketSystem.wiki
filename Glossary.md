@@ -3,8 +3,7 @@
 **Active store (חנות פעילה)** - A shop that hasn't been closed. 
 
 **Discount Policy (מדיניות הנחה)** - System or store rules on discounts.
-
-**User (משתמש)** - Someone that interact with the system.
+**External Service (שרותים חיצוניים)** - Supply Service or Payment Service
 
 **Guest user / Visitor (משתמש-אורח)** – A user of the system which is not logged in to the system.
 
@@ -22,10 +21,10 @@
 
 **Store Manager (מנהל-חנות)** – A Subscribed user that was appoint to the role in a store by a Store Founder or Store Owner.
 
+**Supply Service (שרותי הספקה)** - An external service that gets package and user details, and approve / decline to supply the package.
+
 **Payment Service (סוגי רכישה)** - An external service that gets transaction details, and approve / decline the payment.
 
 **Purchase Policy (מדיניות רכישה)** - System or store rules on purchases.
 
-**Supply Service (שרותי הספקה)** - An external service that gets package and user details, and approve / decline to supply the package.
-
-**External Service (שרותים חיצוניים)** - Supply Service or Payment Service
+**User (משתמש)** - Someone that interact with the system.
