@@ -66,16 +66,18 @@
 
 ## Users 5: Subscribed user as store manager
 * [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
-  - link to acceptance test text : [5](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-5:-store-management-actions)
+  - link to acceptance test text : [2.5](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-5:-store-management-actions)
 
 ## Users 6: Subscribed user as system manager (admin)
 * [GetInStorePurchaseHistoryInformationTest](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L144-L192)
-  - link to acceptance test text : [6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4-:-Purchase-history) //makesure
+  - link to acceptance test text : [2.6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4-:-Purchase-history) //makesure
+* [Admin getting info about subscribed user](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/GetUserInfoTest.java)
+  - link to acceptance test text :[2.6.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.6:--Admin-getting-info)
 
 
 
 
-* [ReceivingInformationAndChangingIdentifyingInformationTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
+* [Receiving Information And Changing Identifying Information Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
   - link to acceptance test text : [3.8]()
 
 
