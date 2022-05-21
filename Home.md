@@ -26,3 +26,4 @@
 * [Convenient user interface - part 4.3](https://github.com/naomikorem/MarketSystem/wiki/Convenient-UI)
 * [User interface document](https://github.com/naomikorem/MarketSystem/wiki/User-interface-document)
 * [Specification document](https://github.com/naomikorem/MarketSystem/wiki/Specification-document)
+* [Statechart diagrams v-2](https://github.com/naomikorem/MarketSystem/wiki/Statechart-diagrams-2)
