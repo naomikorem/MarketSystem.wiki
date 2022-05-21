@@ -15,7 +15,7 @@
 ## Users 1: General Guest Actions
 * [System Enter Test 2.1.1](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SystemEnterTest.java)
   - link to acceptance test text : [2.1.1](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1---Entrance)
-* [Logout test](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/LogoutTest.java)
+* [Logout test 2.1.2](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/LogoutTest.java)
 * [Register Test 2.1.3](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/RegisterTest.java)
   - link to acceptance test text : [2.1.3](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.3-:-Register)
 * [Login Test 2.1.4](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LoginTest.java)
