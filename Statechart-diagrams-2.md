@@ -1,2 +1,2 @@
-* [use case II.1.4 - Login](https://github.com/naomikorem/MarketSystem/wiki/Statechart-for-use-case-II.1.4-:-Login)
-* [use case II.4.4 - Assign new store manager](https://github.com/naomikorem/MarketSystem/wiki/statechart-for-use-case-II.4.4-:-Assign-new-store-manager)
+* [use case II.1.4 - Login](https://github.com/naomikorem/MarketSystem/wiki/Statechart-for-use-case-II.1.4-:-Loginv2)
+* [use case II.4.4 - Assign new store manager](https://github.com/naomikorem/MarketSystem/wiki/statechart-for-use-case-II.4.4-:-Assign-new-store-managerv2)
