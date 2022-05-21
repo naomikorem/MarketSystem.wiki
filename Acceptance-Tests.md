@@ -45,6 +45,8 @@
 
 [Acceptance Test for Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.2:-Opening-a-store)
 
+[Acceptance Test for Case 3.7 - Personal purchase history](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.7:-Personal-purchase-history)
+
 
 **Acceptance Tests for use case 4:**
 
