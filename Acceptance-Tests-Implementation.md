@@ -15,6 +15,7 @@
 ## Users 1: General Guest Actions
 * [SystemEnterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/SystemEnterTest.java)
   - link to acceptance test text : [2.1.1](https://github.com/naomikorem/MarketSystem/wiki/Case-1.1---Entrance)
+* [Logout test](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/LogoutTest.java)
 * [RegisterTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/RegisterTest.java)
   - link to acceptance test text : [2.1.3](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-1.3-:-Register)
 * [LoginTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/LoginTest.java)
@@ -40,7 +41,7 @@
 * [OpenStoreTest](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/OpenStoreTest.java)
   - link to acceptance test text : [2.3.2](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.2:-Opening-a-store)
 * [ReceiveInformationAboutPersonalPurchaseHistoryTest](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L106-L117)
-  - link to acceptance test text : [2.3.7]() - to add in text
+  - link to acceptance test text : [2.3.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.7:-Personal-purchase-history) 
 
 ## Users 4: Subscribed user as store owner
 * [StoreManagment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
