@@ -3,11 +3,14 @@
 **Active store (חנות פעילה)** - A shop that hasn't been closed. 
 
 **Discount Policy (מדיניות הנחה)** - System or store rules on discounts.
+
 **External Service (שרותים חיצוניים)** - Supply Service or Payment Service
 
 **Guest user / Visitor (משתמש-אורח)** – A user of the system which is not logged in to the system.
 
-**Inactive store (חנות סגורה)** - A shop that has been closed.
+**Inactive store / Closed store (חנות סגורה)** - A shop that has been closed.
+
+**Regisration(הרשמה)** - when a guest user want to become a subscribed user it needs to register to the sysyem.
 
 **Shopping basket(סל קניות)** - contains all the products that the customer is interested in purchasing from a specific store.
 
