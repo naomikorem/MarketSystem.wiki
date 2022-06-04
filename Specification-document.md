@@ -8,5 +8,5 @@
 |Ease of use |User Edit Information.|When a user performs a "dangerous" action that could lead to an error, such as closing a store permanently, a message pops up indicating the process that is about to take place. | SLI|
 |The system will be easy to understand | The user needs to understand the form of writing and vocabulary used on the site|  |SLO|
 |Message (content) in clear to each graphic element |User adds external service. | At any supported resolution, there are no two elements overlapping graphics (except floating dialogs).| SLI |
-|Readable text without reading aids| User use the website.| We made sure to use legible text size|SLI|
+|Readable text without reading aids| User use the website.| We made sure that any text that important for the user to see will be in font size of at least  15px / 90% / 0.9em|SLI|
 
