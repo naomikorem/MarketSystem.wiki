@@ -10,6 +10,8 @@
 
 **Inactive store / Closed store (חנות סגורה)** - A shop that has been closed.
 
+**Item/ Product (מוצר)** - A shop holds items/products they sale.
+
 **Payment Service (סוגי רכישה)** - An external service that gets transaction details, and approve / decline the payment.
 
 **Purchase Policy (מדיניות רכישה)** - System or store rules on purchases.
