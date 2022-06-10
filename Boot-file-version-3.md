@@ -1,4 +1,4 @@
-### Registration to the system:
+[### Registration to the system]():
   register(String email, String userName, String firstName, String lastName, String password)
 
 * For example, if Joe Smith is wanting to register the system, the input will be as followed:
