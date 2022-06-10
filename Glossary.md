@@ -10,7 +10,11 @@
 
 **Inactive store / Closed store (חנות סגורה)** - A shop that has been closed.
 
-**Regisration(הרשמה)** - when a guest user want to become a subscribed user it needs to register to the sysyem.
+**Payment Service (סוגי רכישה)** - An external service that gets transaction details, and approve / decline the payment.
+
+**Purchase Policy (מדיניות רכישה)** - System or store rules on purchases.
+
+**Registration(הרשמה)** - when a guest user want to become a subscribed user it needs to register to the system.
 
 **Shopping basket(סל קניות)** - contains all the products that the customer is interested in purchasing from a specific store.
 
@@ -25,9 +29,5 @@
 **Store Manager (מנהל-חנות)** – A Subscribed user that was appoint to the role in a store by a Store Founder or Store Owner.
 
 **Supply Service (שרותי הספקה)** - An external service that gets package and user details, and approve / decline to supply the package.
-
-**Payment Service (סוגי רכישה)** - An external service that gets transaction details, and approve / decline the payment.
-
-**Purchase Policy (מדיניות רכישה)** - System or store rules on purchases.
 
 **User (משתמש)** - Someone that interact with the system.
