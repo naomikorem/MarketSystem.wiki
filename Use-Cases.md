@@ -41,6 +41,11 @@
 
 [Case 3.2 - Opening a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.2:-Opening-a-store)
 
+[Case 3.4 - Rating an item](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.4:-Rating-an-item)
+
+[Case 3.7 - Persinal purchase hostory](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.7:-Personal-purchase-history)
+
+[Case 3.8 - Persinal info](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.8:-Personal-info)
 
 ### Use Case 4: Purchase Subscribed user Actions  
 
@@ -50,11 +55,17 @@
 
 [Case 4.4 - Assigning a new store owner](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:-Assigning-a-new-store-owner)
 
+[Case 4.5 - Remove store owner possition](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.5:-Remove-store-owner-from-posittion)
+
 [Case 4.6 - Add a new manager](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.6:-Add-a-new-manager)
 
 [Case 4.7 - Changing permissions of store manager](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.7:-Changing-permissions-of-store-manager)
 
+[Case 4.8 - Remove store manager possition](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.8:-Remove-store-manager-from-posittion)
+
 [Case 4.9 - Closing a store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.9:-Closing-a-store)
+
+[Case 4.10 - Reopen store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.10:-Reopen-store)
 
 [Case 4.11 - Getting information about managers in the store](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.11:-Getting-information-about-managers-in-the-store)
 
