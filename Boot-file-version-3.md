@@ -136,3 +136,24 @@ Adding a purchase policy, can't buy pie after 22:00 :
 * Add a rating for a product just been purchased (as showed above):
 
 7. setItemRating(1, 2, 3.0)
+
+### Close store:
+  closeStore(int storeId)
+
+* Assuming the store-id is 1:
+
+1. register(JoeSmith@gmail.com, JoeSmith, Joe, Smith, password).
+2. login(JoeSmith, password)
+3. addNewStore(Joe, "store")
+4. closeStore(1)
+
+### Reopen a store:
+  reopenStore(int storeId)
+
+* After closing a store you can reopen it:
+
+1. register(JoeSmith@gmail.com, JoeSmith, Joe, Smith, password).
+2. login(JoeSmith, password)
+3. addNewStore(Joe, "store")
+4. closeStore(1)
+5. reopenStore(1)
