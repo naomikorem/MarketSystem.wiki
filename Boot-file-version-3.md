@@ -64,3 +64,75 @@
 
 presenting the user the following products:
 > greenbanana , yellowbanana 
+
+### Add Discount:
+  addDiscount(int storeId, double percentage)
+
+* Adding 50% discount to a store, assuming the store-id is 1:
+
+1. register(JoeSmith@gmail.com, JoeSmith, Joe, Smith, password).
+2. login(JoeSmith, password)
+3. addNewStore(Joe, "store")
+4. addDiscount(1, 0.5)
+
+Add discount for Category:
+  addCategoryPredicateToDiscount(int storeId, int discountId, String type, String categoryName)
+
+5. addCategoryPredicateToDiscount(1, 2, OR, FOOD)
+
+Add discount for minimal price for a basket:
+  addBasketRequirementPredicateToDiscount(int storeId, int discountId, String type, double minPrice)
+
+5. addBasketRequirementPredicateToDiscount(1, 2, AND, 50.90)
+
+### Add Purchase policy:
+  addPolicy(int storeId, int hour, Calendar date)
+
+* Assuming the store-id is 1 and the policy id is 2 and item-id is 3. 
+
+Adding a purchase policy, can't buy pie in 9.9:
+   
+  addItemNotAllowedInDatePredicateToPolicy(int storeId, int policyId, String type, int itemId, Calendar date)
+
+1. register(JoeSmith@gmail.com, JoeSmith, Joe, Smith, password).
+2. login(JoeSmith, password)
+3. addNewStore(Joe, "store")
+4. addItemToStore(1, pie, FOOD, 3.14, 10)
+5. addPolicy(1, 24, 01.01.0001)
+6. addItemNotAllowedInDatePredicateToPolicy(1, 2, OR, 3, 9.9.2022)
+
+Adding a purchase policy, can't buy pie after 22:00 :
+   addItemPredicateToPolicy(int storeId, int policyId, String type, int itemId, int hour)
+
+6. addItemPredicateToPolicy(1, 2, AND, 3, 22)
+
+### Add item to cart:
+  addItemToCart(int storeId, int itemId, int amount)
+
+*  Add 3 bananas to the cart, from a store-id 1, item-id is 2:
+
+1. register(JoeSmith@gmail.com, JoeSmith, Joe, Smith, password).
+2. login(JoeSmith, password)
+3. addNewStore(Joe, "store")
+4. addItemToStore(1, banana, FOOD, 3.00, 10)
+5. addItemToCart(1, 2, 3)
+
+
+### Purchase a cart:
+  purchaseShoppingCart(PaymentParamsDTO(String ServiceName, String card_number, String month, String year, String holder, String ccv, String id), SupplyParamsDTO(String ServiceName, String name, String address, String city, String country, String zip))
+
+* Purchase a cart:
+
+1. register(JoeSmith@gmail.com, JoeSmith, Joe, Smith, password).
+2. login(JoeSmith, password)
+3. addNewStore(Joe, "store")
+4. addItemToStore(1, pie, FOOD, 3.14, 10)
+5. addItemToCart(1, 2, 1)
+6. purchaseShoppingCart(PaymentParamsDTO(ServiceName, 1234123412341234, 11, 2028, Joe Smith, 111 123456789), SupplyParamsDTO(Card, visa, alecsander 4, bear sheva, isreal, 1234567))
+
+### Updating rating for a product:
+  setItemRating(int storeId, int itemId, double rate)
+
+* Add a rating for a product just been purchased (as showed above):
+
+7. setItemRating(1, 2, 3.0)
