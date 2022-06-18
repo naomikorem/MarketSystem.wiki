@@ -36,4 +36,4 @@
 * [Boot from "Start-up" file](https://github.com/naomikorem/MarketSystem/wiki/Boot-file-version-3)
 
 **Version 4:**
-*[White Diagram](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram-version-4)
+* [White Diagram](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram-version-4)
