@@ -2,6 +2,10 @@
 
 **Active store (חנות פעילה)** - A shop that hasn't been closed. 
 
+**Bid (הצעת מחיר)** - Bid for a product store. Store owners or Administrators - they have the appropriate privileges, can: accepts/ declined/ offer a counter offer
+
+**DataBase (מסד נתונים)** - The persistent data is stored their.
+ 
 **Discount Policy (מדיניות הנחה)** - System or store rules on discounts.
 
 **External Service (שרותים חיצוניים)** - Supply Service or Payment Service
