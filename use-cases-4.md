@@ -81,4 +81,6 @@
 
 [Case 6.6 - Admin get infformation about subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.6:-Admin-get-subscribed-user-information:)
 
-[Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-addBid:)
+[Add Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-addBid:)
+
+[Remove Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-removeBid:)
