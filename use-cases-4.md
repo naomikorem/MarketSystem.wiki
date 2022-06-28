@@ -84,3 +84,5 @@
 [Add Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-addBid:)
 
 [Remove Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-removeBid:)
+
+[Submit a purchase offer](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-purchase-offer:)
