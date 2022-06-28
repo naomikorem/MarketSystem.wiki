@@ -37,6 +37,14 @@
 
 **Version 4:**
 * [Use Cases](https://github.com/naomikorem/MarketSystem/wiki/use-cases-4)
+* [Acceptance Tests in text](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Tests)
+* [Initialization file](https://github.com/naomikorem/MarketSystem/wiki/init-file-1)
+* [Configuration file](https://github.com/naomikorem/MarketSystem/blob/milestone4/ServerFiles/config.properties)
+* [Boot from "Start-up" file](https://github.com/naomikorem/MarketSystem/wiki/Boot-file-version-3)
 * [White Diagram](https://github.com/naomikorem/MarketSystem/wiki/White-Diagram-version-4)
-* [Init file](https://github.com/naomikorem/MarketSystem/wiki/init-file-1)
 * [White Diagram - Full/Semi/None](https://github.com/naomikorem/MarketSystem/wiki/Full-Semi-None-version-3)
+* [Architecture Diagram](https://github.com/naomikorem/MarketSystem/wiki/Architecture-Model-Version-3)
+* [Convenient user interface - part 4.3](https://github.com/naomikorem/MarketSystem/wiki/Convenient-UI)
+* [User interface document](https://github.com/naomikorem/MarketSystem/wiki/User-interface-document)
+* [Specification document](https://github.com/naomikorem/MarketSystem/wiki/Specification-document)
+* [Statechart diagrams](https://github.com/naomikorem/MarketSystem/wiki/Statechart-diagrams-2)
