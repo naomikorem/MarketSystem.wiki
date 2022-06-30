@@ -41,9 +41,14 @@
   - link to acceptance test text : [2.3.1](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.1:-logout-for-subscribed-user)
 * [Open Store Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/OpenStoreTest.java)
   - link to acceptance test text : [2.3.2](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.2:-Opening-a-store)
+* [Rating an item](https://github.com/naomikorem/MarketSystem/blob/milestone4/ServerFiles/src/main/java/acceptenceTests/RatingTest.java)
+  - link to acceptance test text : [2.3.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.4:-Rating-an-item)
 * [Receive Information About Personal Purchase History Test](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L106-L117)
   - link to acceptance test text : [2.3.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.7:-Personal-purchase-history) 
 * [Getting info about user](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/GetUserInfoTest.java)
+   - link to acceptance test text : [2.3.8](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.8:-Personal-info)
+* [Receiving Information And Changing Identifying Information Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
+  - link to acceptance test text : [3.8](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.8:-Personal-info)
 
 ## Users 4: Subscribed user as store owner
 * [Store Managment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
@@ -60,6 +65,8 @@
   - link to acceptance test text : [2.4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
 * [Action By Permissions Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ActionByPermissionsTest.java)
   - link to acceptance test text : [2.4.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.6:-Add-a-new-manager)+[2.4.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-4.7:-Changing-permissions-of-store-manager)
+* [Remove Store manager from  position](https://github.com/naomikorem/MarketSystem/blob/49cb73dda75fef45f4d4c6049e633552c6b75832/ServerFiles/src/main/java/acceptenceTests/NotificationsTests.java#L162-L176)
+  - link to acceptance test text :  [2.4.8](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.8:-Remove-store-manager-from-posittion)
 * [Close Store](https://github.com/naomikorem/MarketSystem/blob/main/src/main/java/acceptenceTests/NotificationTest.java)
   - link to acceptance test text : [2.4.9](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.9:-Closing-a-store)
 * [Getting information about managers in the store](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/ManagerTest.java) 
@@ -73,15 +80,14 @@
 
 ## Users 6: Subscribed user as system manager (admin)
 * [Get In Store Purchase History Information Test](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L144-L192)
-  - link to acceptance test text : [2.6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4-:-Purchase-history) //makesure
+  - link to acceptance test text : [2.6.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.4-:-Purchase-history) 
 * [Admin getting info about subscribed user](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/GetUserInfoTest.java)
   - link to acceptance test text :[2.6.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.6:--Admin-getting-info)
 
 
+*[Bid](https://github.com/naomikorem/MarketSystem/blob/milestone4/ServerFiles/src/main/java/acceptenceTests/BidsTests.java)
 
 
-* [Receiving Information And Changing Identifying Information Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
-  - link to acceptance test text : [3.8]()
 
 
 
