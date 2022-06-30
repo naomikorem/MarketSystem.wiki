@@ -26,10 +26,8 @@ The store purchase / discount policy changed accordingly to the store's owner in
    1. The system returns an error message to the user.
 3. Else: The system add the new potential store owner in the "waiting for approvement list".
 4. The rest of the store owners can accept / decline the appointee
-
-  4.1 if a store owner is decline the appointee then it removed from the waiting list and will not be appointed.
-
-  4.2 else, if all the store owners approve the appointee then the user is set a store owner and remove from the waiting list.
+   4.1 if a store owner declines the appointee then it removed from the waiting list and will not be appointed.
+   4.2 else, if all the store owners approve the appointee then the user is set a store owner and remove from the waiting list.
 
 4. The store owner receives a success message.
 
