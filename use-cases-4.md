@@ -85,3 +85,5 @@
 
 [Remove Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-removeBid:)
 
+[Approve Bid and Add to cart](https://github.com/naomikorem/MarketSystem.wiki.git:)
+
