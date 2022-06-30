@@ -4,12 +4,10 @@ add bid action
 
 ## **Actors** 
 
-Subscribed user .
-store owners and managers with bids permission
-
+Subscribed user.
 ## **Pre conditions** 
 
-User is logged in and had a bid on an existing product. 
+User is logged in and is bidding on an existing product. 
 
 ## **Parameters** 
 
@@ -25,9 +23,21 @@ and in the costumer's cart.
 
 2. The item it tries to bid is an item that exists in the store.
 
-3. The bid is added to the store.
+3. The system act according to the legal action.
 
-4. the user modifies the bud's price. 
+## **Alternative flows**
 
-5. the price of the bid updated and all owners and relevant manages get a notification and need to approve agene.
+1. The user isn't a subscribed user (a guest).
+
+   1.1 The system returns a matching error message to the requesting user.
+
+2. The user is a subscribed user that ask to bid for an item in a non-existing store.
+   
+   2.1 The system returns a matching error message to the requesting user.
+
+3. The subscribed user ask to bid for a non-existing item.
+
+   3.1 The system returns a matching error message to the requesting user.
+
+
 
