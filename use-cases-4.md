@@ -87,6 +87,6 @@
 
 [Approve Bid and Add to cart](https://github.com/naomikorem/MarketSystem/wiki/Approve-Bid-and-Add-to-cart)
 
-[Modify bid action / Counter offer](https://github.com/naomikorem/MarketSystem/wiki/Modify-bid-action---Counter-offer)
+[Modify bid / Counter offer](https://github.com/naomikorem/MarketSystem/wiki/Modify-bid-action---Counter-offer)
 
 
