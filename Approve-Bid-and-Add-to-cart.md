@@ -27,21 +27,7 @@ and in the costumer's cart.
 
 3. The bid is added to the store.
 
-4. the  owners and managers with bids permission approve the bid.
+4. the user modifies the bud's price. 
 
-5. the costumer adds the bid to his cart.
-
-## **Alternative flows**
-
-1. The user is a subscribed user.
-
-2. The item it tries to bid is an item that exists in the store.
-
-3. The bid is added to the store.
-
-4. not all owners and managers with bids permission approve the bid.
-
-5. the costumer adds the bid to his cart.
-
-6. the costumer gets an error message with relevant information. 
+5. the price of the bid updated and all owners and relevant manages get a notification and need to approve agene.
 
