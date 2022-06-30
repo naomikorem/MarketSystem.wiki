@@ -45,15 +45,13 @@
   - link to acceptance test text : [2.3.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.4:-Rating-an-item)
 * [Receive Information About Personal Purchase History Test](https://github.com/naomikorem/MarketSystem/blob/3450a72c95a2518747cd001f3346397451d2148c/src/main/java/acceptenceTests/HistoryTests.java#L106-L117)
   - link to acceptance test text : [2.3.7](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-3.7:-Personal-purchase-history) 
-* [Getting info about user](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/GetUserInfoTest.java)
+* [Getting info about user](https://github.com/naomikorem/MarketSystem/blob/milestone2/ServerFiles/src/main/java/acceptenceTests/GetUserInfoTest.java) and another test for [Receiving Information And Changing Identifying Information Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
    - link to acceptance test text : [2.3.8](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.8:-Personal-info)
-* [Receiving Information And Changing Identifying Information Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ReceivingInformationAndChangingIdentifyingInformationTest.java)
-  - link to acceptance test text : [3.8](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-3.8:-Personal-info)
 
 ## Users 4: Subscribed user as store owner
 * [Store Managment](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/StoreOwnerManageSupplyTest.java)
   - link to acceptance test text : [2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.1:-Storage-management)
-* [Shooping Cart Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
+* [Shopping Cart Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/acceptenceTests/ShoppingCartTest.java)
   - link to acceptance test text : [2.4.1](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.1---View-the-contents-of-the-shopping-cart)+[2.4.2](https://github.com/naomikorem/MarketSystem/wiki/Case-2.4.2---Making-changes-to-the-shopping-cart-contents)
 * [Owner Test](https://github.com/naomikorem/MarketSystem/blob/milestone1/src/main/java/UnitTests/OwnerTest.java)
   - link to acceptance test text : [2.4.4](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-4.4:-Assigning-a-new-store-owner)
@@ -85,7 +83,7 @@
   - link to acceptance test text :[2.6.6](https://github.com/naomikorem/MarketSystem/wiki/Acceptance-Test-2.6:--Admin-getting-info)
 
 
-*[Bid](https://github.com/naomikorem/MarketSystem/blob/milestone4/ServerFiles/src/main/java/acceptenceTests/BidsTests.java)
+* [Bid](https://github.com/naomikorem/MarketSystem/blob/milestone4/ServerFiles/src/main/java/acceptenceTests/BidsTests.java)
 
 
 
