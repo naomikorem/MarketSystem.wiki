@@ -81,12 +81,7 @@
 
 [Case 6.6 - Admin get infformation about subscribed user](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-6.6:-Admin-get-subscribed-user-information:)
 
-[Add Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-addBid:)
+[Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-addBid:)
 
-[Remove Bid](https://github.com/naomikorem/MarketSystem/wiki/Use-Case-removeBid:)
-
-[Approve Bid and Add to cart](https://github.com/naomikorem/MarketSystem/wiki/Approve-Bid-and-Add-to-cart)
-
-[Modify bid / Counter offer](https://github.com/naomikorem/MarketSystem/wiki/Modify-bid-action---Counter-offer)
 
 
