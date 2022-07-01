@@ -1,14 +1,15 @@
 ## **Description** 
 
-add bid action
+Bid action
 
 ## **Actors** 
 
-Subscribed user .
+Subscribed user, Store owners.
 
 ## **Pre conditions** 
 
-User is logged in and is bidding for an existing product. 
+User is logged in, 
+Store is owned by store owners. 
 
 ## **Parameters** 
 
@@ -23,7 +24,24 @@ The legal action was successfully performed in the store for the given item
 
 2. The item it tries to bid is an item that exists in the store.
 
-3. The system act according to the legal action.
+3. The system presents the bid to the store-owners.
+
+   3.1. The store owners accepts the bid
+
+   3.2. the user will be able to add the item to the cart for the bid price
+
+## **Alternative flow - counter offer**
+
+1. The user is a subscribed user.
+
+2. The item it tries to bid is an item that exists in the store.
+
+3. The system presents the bid to the store-owners.
+
+   3.1. A store owners rejects the bid offer
+
+   3.2. The bid offer is removed from the list for the current store
+
 
 ## **Alternative flows**
 
